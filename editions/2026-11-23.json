@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-23",
+  "items": [
+    {
+      "id": "2026-11-23-1",
+      "title": "Design Writing: Working with AI Agents",
+      "url": "https://automattic.design/2026/11/16/design-writing-working-with-ai-agents/",
+      "source": "Automattic Design (Michael Pick)",
+      "lane": "essay",
+      "summary": "The design writing team at Automattic (the company behind WordPress.com) shows how they got AI agents to write interface copy that doesn't read like AI: two installable instruction packs, one for app text and one for video voiceovers, that make the agent ask about audience and brand before writing, follow three core rules (don't parrot the prompt back, vary sentence shapes, don't attach concrete verbs to abstract ideas) and pass an automatic check of 47 banned words and 33 banned phrasings.",
+      "why": "Cuemath writes for children, and the piece cites Jakob Nielsen's finding that ChatGPT writes at a 16th-grade (graduate) reading level and still lands two grades too high when asked for 8th grade; Automattic's ask-first skill plus word-ban checker is a pattern the team could copy so AI-drafted hints, empty states and belt-up messages come out at a kid's reading level and in Cuemath's voice."
+    },
+    {
+      "id": "2026-11-23-2",
+      "title": "Making AI Tutoring Productive: Evidence from a Mastery-Based Math Practice Experiment",
+      "url": "https://edworkingpapers.com/sites/default/files/ai26-1552.pdf",
+      "source": "EdWorkingPapers (Oreopoulos, Liut, Sungu & Low)",
+      "lane": "essay",
+      "summary": "A randomised trial with 6,000+ US middle-schoolers on a maths practice app, testing an AI tutor (hints posed as a two-option 'what's the right first step?' question, walkthroughs after wrong answers) against just showing the worked solution, and a get-three-right-in-a-row rule against no rule: AI kids went slower but bounced back from mistakes faster, and the three-in-a-row rule got more kids to the milestone without improving their score on a test a week later, with the best (if tentative) gains when AI help was built into the mastery flow.",
+      "why": "It tests two things MathGym is built on, where AI help should sit (right after a wrong answer, and as a question rather than the answer) and whether a streak-style mastery gate actually produces learning, and the finding that the gate alone didn't is a direct challenge to how belts and level-ups get earned; it's an unreviewed working paper with tentative effects, so read it as a design hypothesis to test, not proof."
+    },
+    {
+      "id": "2026-11-23-3",
+      "title": "Illinois Department of Human Rights",
+      "url": "https://fontsinuse.com/uses/81223/illinois-department-of-human-rights",
+      "source": "Fonts In Use (Span)",
+      "lane": "inspiration",
+      "summary": "Studio Span's rebrand of the Illinois state agency that handles discrimination complaints: 'HUMAN' and 'RIGHTS' happen to be the same width, so stacked they form an equals sign, the short mark stands on two equal bars (part equals sign, part flag stripe), it's set in a modern take on Franklin Gothic, and a 99-page guide with ready-made templates lets staff produce consistent material for everything from legal documents to Pride and the State Fair.",
+      "why": "Two lessons for Cuemath's brand work: one geometric idea that carries the whole message (the words literally make an equals sign, a neat trick for a maths brand to study), and accessibility treated as making things understandable to a worried, confused audience rather than a compliance box, backed by a template system that keeps a small team consistent across very different surfaces, the job CueDesign exists to do."
+    },
+    {
+      "id": "2026-11-23-4",
+      "title": "Building Moodle's design system for machine consumption, from scratch",
+      "url": "https://zeroheight.com/blog/building-moodles-design-system-for-machine-consumption-from-scratch/",
+      "source": "zeroheight blog (Zoe Rippon, Moodle)",
+      "lane": "essay",
+      "summary": "Moodle's director of experience design explains how the 23-year-old open-source learning platform (half a billion users) built its first design system to be readable by AI tools as well as people: 15 rules grouped under 'Clarity' (every component means exactly one thing) and 'Parity' (design and code use the same names), detailed written descriptions on every Figma component telling an AI its states and variants, AI instructions updated as part of every code change, and a home-made Figma plugin that uses Claude to score each component against the rules.",
+      "why": "It's the closest peer case to CueDesign, an education platform whose system has to work for designers and AI tools at once, and its main finding (going 'AI-first' mostly meant enforcing old good practice with zero exceptions: meaningful names, a token for every value, every state designed) turns 'make our system AI-ready' into a concrete checklist; it's from August but has never been featured."
+    },
+    {
+      "id": "2026-11-23-5",
+      "title": "The great Alpha debate",
+      "url": "https://substack.nomoremarking.com/p/the-great-alpha-debate",
+      "source": "Daisy Christodoulou (No More Marking)",
+      "lane": "essay",
+      "summary": "Former teacher and assessment expert Daisy Christodoulou weighs up Alpha School, the US private-school chain where kids learn academics through apps for two hours a day: she credits it for using the learning-science-based app Math Academy, then shows its 'learn twice as much' promise shifts meaning between documents and its published data has gaps, and names two results that would win her over (an AI maths tutor as effective as Google and Eedi's, or 90% of 100,000+ seven-year-olds passing a phonics check).",
+      "why": "Alpha runs its maths on Math Academy, the closest rival model to MathGym, and the piece is a sharp preview of the scrutiny any 'kids learn faster with us' claim will get, Cuemath's included: one consistent definition, matched before-and-after data for every student, and a bar that others are already clearing."
+    },
+    {
+      "id": "2026-11-23-6",
+      "title": "Singapore, Limitless by Design",
+      "url": "https://fontsinuse.com/uses/81102/singapore-limitless-by-design",
+      "source": "Fonts In Use (The Gentle Studio)",
+      "lane": "inspiration",
+      "summary": "The Gentle Studio's visual system for the Design Singapore Council's Design 2035 plan (D35): bold shapes that morph into endless variations across print and digital but always cover exactly the same area, 35 square units, with a 'beacon yellow' guiding the reader through the publication and headlines in Majulah, a typeface based on Singapore's local shop signage.",
+      "why": "It builds a whole identity on a maths idea, shapes that change form but keep the same area, which is exactly the kind of rule-based, number-driven visual language Cuemath could borrow for illustrations or belt graphics, and it shows one tight constraint producing endless variety without losing consistency."
+    }
+  ]
+}
