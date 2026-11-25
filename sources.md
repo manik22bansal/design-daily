@@ -80,6 +80,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 |---|---|---|---|
 | Yu-kai Chou | yukaichou.com | 3 | Creator of the Octalysis gamification framework; writes on motivation design, AI × engagement. new 2026-09-16. |
 | Khan Academy Blog | blog.khanacademy.org | 3 | Primary source from the closest K-12 math-practice peer: motivation design (Missions, Gems, class goals), Khanmigo AI-tutor behaviour. Skip the curriculum/course announcements. new 2026-11-09. |
+| EdWorkingPapers (Annenberg, Brown) | edworkingpapers.com | 3 | Working papers in education research; randomised trials and meta-analyses on math practice apps and AI tutoring. Unreviewed, so state that in the why. Featured 2026-11-23 and 2026-11-26. new 2026-11-25. |
 
 ## Design × AI
 | Source | URL | Score | Notes |
@@ -87,6 +88,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Luke Wroblewski | lukew.com | 4 | Practitioner writing on AI + product/design, primary source |
 | Shape of AI | shapeof.ai | 4 | UX patterns for AI products (Emily Campbell) |
 | Jakob Nielsen — UX Tigers | uxtigers.com | 3.75 | AI + UX, research-grounded, opinionated. ⭐ 2026-07-04: star on "Intentmaking, Sensemaking" (2026-06-20-5). |
+| The Ambitious Designer | ambitiousdesigner.substack.com | 3 | Pseudonymous solo designer on an engineering team; concrete writing on running a design system through the files AI coding agents read. new 2026-11-25. |
 
 ## Retired / do not cite
 | Source | Why |

@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-26",
+  "items": [
+    {
+      "id": "2026-11-26-1",
+      "title": "We built the AI study tool every parent wants. Almost nobody used it",
+      "url": "https://fortune.com/2026/11/18/ai-tutoring-alpha-school-khanmigo-human-tutors-roee-naim-tutorela/",
+      "source": "Fortune (Roee Naim, Tutorela)",
+      "lane": "essay",
+      "summary": "The CEO of Tutorela, a tutoring company, writes that its maths practice app (10,000+ exercises, full worked solutions, an AI helper) was used by only about 10% of students on their own, but once tutors chose, assigned and followed up on the practice, more than half of students completed it, with the same app and the same exercises; he lines this up with a two-year school study where kids rarely asked Khan Academy's AI tutor for help unprompted.",
+      "why": "This is Cuemath's model (a live tutor plus a practice app) with hard numbers attached, and it argues the biggest lever for MathGym may be designing the tutor's part in assigning and checking practice rather than adding more features or AI to the app itself; it's a founder's op-ed, so the usage numbers are his company's own, not a controlled study."
+    },
+    {
+      "id": "2026-11-26-2",
+      "title": "Who Designs the Product When Agents Write the Code?",
+      "url": "https://ambitiousdesigner.substack.com/p/design-system-for-ai-agents",
+      "source": "The Ambitious Designer (Substack)",
+      "lane": "essay",
+      "summary": "A solo designer on a team of engineers who build with AI coding agents explains how they stopped handing over Figma files and now write the instruction files the agents read instead: hard rules (colours, spacing, illustration specs) go in machine-readable files the agents must obey, judgement calls go in plain-English notes, and every exception is labelled with whether the agent may copy it elsewhere, so one special round button doesn't turn every button round.",
+      "why": "It's the most practical answer yet to how a small design team keeps a design system like CueDesign intact once engineers ship with Claude or Cursor, and the exceptions file with its 'Generalize: yes/no' flag is a pattern the team could copy straight into its own agent files; the author also lists where the setup breaks (a second designer, the designer becoming a bottleneck, agents editing the rules), which is worth knowing before scaling it."
+    },
+    {
+      "id": "2026-11-26-3",
+      "title": "Natural History Museum wayfinding: Discovering more than dinosaurs",
+      "url": "https://dnco.com/work/natural-history-museum-wayfinding",
+      "source": "DNCO (case study)",
+      "lane": "inspiration",
+      "summary": "London studio DNCO's new signs and printed map for the Natural History Museum, the UK's most-visited attraction: rather than add more signs to 140 years of accumulated clutter, they removed information, grouped the whole site into five colour-coded zones that are introduced the moment you arrive and repeated on every sign and map, and redrew the map with most of the architectural detail stripped out.",
+      "why": "The brief is a kids' product problem in physical form ('almost everyone comes for the dinosaurs', and the job was to help them discover what lies beyond the T. Rex), and DNCO's principle of revealing the right information at the right moment through a few colour-coded zones is a model for how a learning app shows a child where they are and nudges them past the one activity they always pick."
+    },
+    {
+      "id": "2026-11-26-4",
+      "title": "The Effects of Standalone Digital Learning Programs on PreK–12 Mathematics and Science Achievement: A Meta-Analysis of Randomized Controlled Trials",
+      "url": "https://edworkingpapers.com/ai26-1646",
+      "source": "EdWorkingPapers (Zhang, Michaelson, Middlebrook, Sahni & Bills)",
+      "lane": "essay",
+      "summary": "Researchers from the American Institutes for Research and J-PAL pooled 68 randomised trials of maths and science apps that teach on their own, and found students using them beat classroom-only peers by a large margin on average (an effect size of 0.47, big by education standards), with the largest gains from apps that responded to each answer and apps that explained a method before drilling it, and the smallest from drills alone.",
+      "why": "It's the broadest current evidence on what makes a practice app like MathGym actually teach: feedback on each answer beat no personalisation (0.53 vs 0.19), explanation plus practice beat practice alone (0.74 vs 0.22), and adjusting difficulty to the child showed no separate benefit once feedback was counted, a useful steer on where design effort should go; it's an unreviewed working paper, the authors call the feature findings suggestive rather than definitive, and gains were smaller in high-income countries."
+    },
+    {
+      "id": "2026-11-26-5",
+      "title": "Medido",
+      "url": "https://fontsinuse.com/uses/81210/medido",
+      "source": "Fonts In Use (Débora Malqui)",
+      "lane": "inspiration",
+      "summary": "Designer Débora Malqui's identity for Medido (the name means 'measured'), a tool that checks how much of a website's marketing tracking actually works: the last 'o' of the logo is a progress ring, she tested 12 typefaces to find one whose bold 'o' is almost a perfect circle (Manrope), the ring on the website only moves when a step has actually finished, and in Hebrew, which has no 'o', a different letter fills from the bottom like a bar chart.",
+      "why": "It's a tidy example of honest progress feedback built into a brand, a ring that moves only when real work is done, which is the same rule belts and XP bars need to follow if kids are going to trust them, and the 'redrawn, not mirrored' Hebrew version is a useful reference if Cuemath's progress marks ever have to work across scripts and languages."
+    },
+    {
+      "id": "2026-11-26-6",
+      "title": "What UX Tasks Will AI Be Able to Do, and When?",
+      "url": "https://www.uxtigers.com/post/ai-ux-progress-rate",
+      "source": "Jakob Nielsen — UX Tigers",
+      "lane": "voices",
+      "summary": "Published today, Jakob Nielsen argues that AI gets good at a design or research task in order of how cheaply its output can be checked, not how hard the task is, and lays out a ladder with dates: work checkable by rules, like layout and accessibility, first (2026–27), then expert reviews, then work that needs real users to judge, then market bets, with only deciding what's worth building and getting a team to commit staying human.",
+      "why": "It gives a design lead a practical test for which Cuemath design and research work to hand to AI now (anything a rule can check) and where to protect the team's time (choosing what's worth building and aligning the room), and it's candid about its limits: he calls the evidence thin and mostly one-off studies, with 80% confidence in the 2027 calls and only 50% for 2030."
+    }
+  ]
+}
