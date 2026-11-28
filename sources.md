@@ -12,6 +12,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Frank Chimero | frankchimero.com | 4 | Design thinking, infrequent but always worth it |
 | Julie Zhuo — The Looking Glass | lg.substack.com | 4 | Design leadership |
 | Robin Rendle | robinrendle.com | 4 | Typography, the web, essays |
+| Mark Otto (Pierre Computer Company) | pierre.computer/writing | 3 | Co-creator of Bootstrap; long, image-heavy craft posts on icon and design-system plumbing (Figma → code pipelines, AI-built plugins). Featured 2026-11-29. new 2026-11-28. |
 | Craig Mod | craigmod.com | 4 | Long-form craft + attention |
 | Linear Blog | linear.app/blog | 4 | Product craft from the most design-led startup |
 | Khoi Vinh — Subtraction | subtraction.com | 3 | Veteran perspective |
@@ -74,6 +75,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | First Round Review | review.firstround.com | 4 | Deep essays on building products and teams |
 | Shreyas Doshi | x.com/shreyas | 3 | Product strategy + craft, sharp threads |
 | Elena Verna — Elena's Growth Scoop | elenaverna.com | 3 | Growth leader; product × growth × AI takes, free newsletter. Feature the concrete product/design pieces, skip the personal-career and rant posts. new 2026-11-19. |
+| Sean Goodwin | seangood.win | 3 | Senior staff product designer at Harvey (ex-Atlassian, Loom, Twitter); short, sharp essays on process and AI-era prototyping; also writes the 'Shipping to Prod' Substack. Featured 2026-11-29. new 2026-11-28. |
 
 ## Gamification & motivation design
 | Source | URL | Score | Notes |

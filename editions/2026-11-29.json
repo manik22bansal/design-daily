@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-29",
+  "items": [
+    {
+      "id": "2026-11-29-1",
+      "title": "On Drawing Icons",
+      "url": "https://pierre.computer/writing/on-drawing-icons",
+      "source": "Pierre Computer Company (Mark Otto)",
+      "lane": "essay",
+      "summary": "Mark Otto, co-creator of Bootstrap, explains how he grew his company's icon set from just under 400 icons to over 1,200: each icon is drawn separately at three sizes (12, 16 and 24 pixels) with its own line thickness because a tiny icon needs fewer details, comes in outline, filled and two-tone versions, and flows from Figma into code through a pipeline he rebuilt after exporting straight to React kept shifting icons by a pixel and bloating their file size.",
+      "why": "It's a working blueprint for the icon layer of CueDesign: separate drawings per size instead of one scaled file, line weights stored as Figma variables, a clean split where 'Figma owns the visual truth, the repository owns all code processing', and a preview page that shows icons beside real labels in a navigation list because isolated icon grids hide the problems; several of his helper plugins were 'vibe coded' with AI, a small, real example of a designer building his own tools."
+    },
+    {
+      "id": "2026-11-29-2",
+      "title": "Children's curiosity leads Kind Studio's Hatching Dragons rebrand",
+      "url": "https://the-brandidentity.com/project/childrens-curiosity-leads-kind-studios-hatching-dragons-rebrand",
+      "source": "The Brand Identity (Kind Studio)",
+      "lane": "inspiration",
+      "summary": "Kind Studio's new identity for Hatching Dragons, a group of multilingual nurseries in London, built around Lumi, a young dragon who grows up alongside the children: each age group has its own crest patch, given to a child when they move up to the next room, and across the patches Lumi grows from an egg into a flying dragon, all set alongside hand-collaged 'fossil' illustrations and the typeface Buenos Aires.",
+      "why": "It's a belt system for under-fives done as brand rather than UI: a mascot whose growth is the progress marker, earned at a real milestone (moving up a room) and handed over as a physical patch, which is a useful reference for how Cuemath's belts and levels could carry a character and a story instead of just a colour change; it's from 3 November, older than usual, but hasn't been featured."
+    },
+    {
+      "id": "2026-11-29-3",
+      "title": "Can AI Generate Good Designs from Raw User Data?",
+      "url": "https://www.nngroup.com/articles/raw-data-vs-synthesized-data/",
+      "source": "Nielsen Norman Group (Megan Chan & Rachel Banawa)",
+      "lane": "essay",
+      "summary": "The UX research firm Nielsen Norman Group had AI design two screens (a form to rebook a cancelled flight and an online checkout) eight times per setup, once fed about 100 raw user comments and once fed a researcher's short list of findings and recommendations drawn from the same comments; the summarised version met 77.9% of a quality checklist against 69.5% for raw comments, and no raw-comment design told travellers whether the cancellation would affect their loyalty miles, while every summarised one did.",
+      "why": "If the team starts handing user research to AI design tools, this is direct evidence that the researcher's synthesis is the valuable input rather than a step to skip, so MathGym interview notes and app reviews should become written findings before they go to the model; the authors flag the limits themselves (one AI setup, two familiar screen types, their own researcher doing the grading), and the free article ends by promoting their paid course."
+    },
+    {
+      "id": "2026-11-29-4",
+      "title": "Poetry Foundation",
+      "url": "https://www.pentagram.com/work/poetry-identity",
+      "source": "Pentagram (Andrea Trabucco-Campos)",
+      "lane": "inspiration",
+      "summary": "Pentagram's new identity for the Poetry Foundation, the Chicago non-profit that publishes Poetry magazine (running since 1912), bringing the magazine, events, library and grants into one system for the first time: a custom typeface called Times Gothic redrawn from scans of a 1906 type specimen, the Pegasus logo in four poses (standing, rearing, galloping, in flight), and two-colour magazine covers built around a single line taken from a poem inside the issue.",
+      "why": "It's an editorial type system with rules a small in-house team can actually follow: poets' words stand in for photography, and a 'stacking' layout along a central axis exists so the internal designers can stay consistent quickly, a good model for any brand team shipping lots of material without a studio on every piece; the one-line-from-inside cover is a neat way of letting the content itself be the visual."
+    },
+    {
+      "id": "2026-11-29-5",
+      "title": "High fidelity, low definition",
+      "url": "https://www.seangood.win/articles/high-fidelity-low-definition",
+      "source": "Sean Goodwin",
+      "lane": "essay",
+      "summary": "Sean Goodwin, a senior staff product designer at the AI company Harvey (previously Atlassian, Loom and Twitter), argues that because AI makes polished prototypes instant, teams jump to high-polish work before agreeing what problem they're solving, and that the level of polish should be picked to match what you need to decide: start rough, and add detail only once the direction is clear.",
+      "why": "It's a short product-thinking check for a team adopting AI prototyping: ask 'What decision will this help us make?' before building any prototype, and remember that 'evaluation has become the bottleneck', a simple rule for design reviews when someone brings a slick AI-built MathGym flow that nobody has yet agreed is solving the right problem."
+    }
+  ]
+}
