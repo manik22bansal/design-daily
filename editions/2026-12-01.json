@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-01",
+  "items": [
+    {
+      "id": "2026-12-01-1",
+      "title": "We are all teachers now",
+      "url": "https://mathematicalmusings.substack.com/p/we-are-all-teachers-now",
+      "source": "Mathematical Musings (Bill McCallum)",
+      "lane": "essay",
+      "summary": "Bill McCallum, a lead writer of the US Common Core maths standards and co-founder of the curriculum maker Illustrative Mathematics, reacts to the 20 November proof of the Riemann hypothesis, maths' most famous unsolved problem, which mathematician Levent Alpöge produced with Anthropic's Claude as 17 million lines of computer-checked code that no person can actually read; drawing on the mathematician Bill Thurston, he argues the point of maths was always human understanding rather than proved statements, so the mathematicians now digging through the proof for ideas people can follow are doing a teacher's job.",
+      "why": "When AI can produce maths no human can follow, a maths-learning company has to be able to say what learning maths is for, and this is a short, quotable answer from one of the most respected people in K-12 maths: 'that feeling of finally getting it' is the thing worth designing Cuemath's lessons and practice screens around, and his calculator example (machines can do the standard algorithms, but students still deserve to understand why they work) is a ready-made line for explaining to parents why understanding beats answer-getting."
+    },
+    {
+      "id": "2026-12-01-2",
+      "title": "Mirror mode",
+      "url": "https://mattstromawn.com/writing/mirror-mode/",
+      "source": "Matt Ström-Awn",
+      "lane": "essay",
+      "summary": "Matt Ström-Awn, a product designer who has worked on Stripe's dashboard, explains how he prototypes: in a private copy of the real product's code that is kept in step with the live app, where he builds new ideas with AI, uses fake stand-in data for features engineers haven't built yet, and hands finished pieces back to engineering as small changes they can review; he is honest about the downsides (people forget it's a prototype, the copy drifts out of date) and ends with a ready-to-paste prompt for setting it up.",
+      "why": "It's a practical answer to the 'design in Figma or in code?' question the team will keep hitting as AI tools spread, and one detail fits MathGym directly: his test build has 'demo toggles' that jump straight to what a user sees on day 1 or day 100, which is exactly what you need to judge belts, streaks and XP screens that only make sense after weeks of use."
+    },
+    {
+      "id": "2026-12-01-3",
+      "title": "Fluoro©’s bold refresh of Young Barbican demystifies the brutalist staple and brings audiences closer to culture",
+      "url": "https://www.itsnicethat.com/articles/fluoro-young-barbican-graphic-design-project-301126",
+      "source": "It's Nice That (Fluoro©)",
+      "lane": "inspiration",
+      "summary": "The agency Fluoro's refresh of Young Barbican, the London arts centre's free membership for 16 to 29 year olds that unlocks £6 tickets: loud, over-saturated 'neo-kitsch' graphics borrowed from old shop-sale signage, white block type bursting out of spiky bubbles, and a hero film of young people moving through the Barbican's concrete buildings.",
+      "why": "It's a clear model for speaking to teenagers without talking down: the designers set out to shift from 'an institution speaking to young people' to a place where young people 'can see themselves', because a generation raised online is 'sceptical of manufactured sincerity and polished persuasion', which is a useful test for any Cuemath screen or campaign aimed at older students, where the friendly tone that works for an eight-year-old can read as condescending."
+    },
+    {
+      "id": "2026-12-01-4",
+      "title": "Creating Pino — An email client with stacks",
+      "url": "https://karrisaarinen.com/posts/creating-pino-an-email-client-with-stacks/",
+      "source": "Karri Saarinen",
+      "lane": "voices",
+      "summary": "Karri Saarinen, Linear's co-founder and designer, describes building Pino over one weekend: a personal email app that puts messages from real people at the top and gathers everything else (receipts, newsletters, notifications) into stacks below; Linear's AI coding agent turned his idea into a plan of tasks, delivered a first working version 24 minutes after he asked, and he steered the rest mostly from his phone by reviewing screenshots and recordings.",
+      "why": "The useful part for a design lead is what was left for the human: the agent got the structure right fast but missed many 'paper cuts', the small interactions you expect in any app, so he added an in-app feedback button that turns each annoyance into a task the agent picks up, and his one-line icon brief ('Susan Kare-inspired pixelated icon, envelopes in a stack', after the designer of the original Mac icons) shows the kind of direction that gets a good first draft; it doubles as an advert for Linear's own tools, so read it as one practitioner's setup, not a neutral review."
+    },
+    {
+      "id": "2026-12-01-5",
+      "title": "Kumon Up: Private Tutoring Centers and Student Achievement",
+      "url": "https://edworkingpapers.com/ai26-1663",
+      "source": "EdWorkingPapers (Joshua Goodman & Samuel Nitkin)",
+      "lane": "essay",
+      "summary": "A Boston University working paper, not yet peer reviewed, giving the first national picture of US tutoring chains like Kumon, Sylvan and Mathnasium: only 1.5% of households with school-age children pay for tutoring (about $270 a month), the richest tenth of households make up 46% of those payers, Asian-American families use it at three times the national rate, and when a school district gets its first chain centre, district-wide maths scores rise slightly (0.029 standard deviations) and keep rising for five years, with the gains concentrated among White and Asian students.",
+      "why": "It's hard data on the exact US market Cuemath sells into, who pays for after-school maths and what in-person chains measurably deliver, so it's useful framing for how Cuemath's product and brand position against Kumon-style centres, and its finding that chains mostly reach affluent families who live near a physical centre is the gap an online maths product claims to close."
+    },
+    {
+      "id": "2026-12-01-6",
+      "title": "D&AD New Blood Early Careers Report: A Work in Progress",
+      "url": "https://www.dandad.org/insights/learning/emerging-creative-report",
+      "source": "D&AD",
+      "lane": "news",
+      "summary": "D&AD, the UK creative-industry awards body, published a report on 30 November built on 3,444 students and recent graduates plus 45 industry practitioners and 20 educators: almost half of young creatives say the job they trained for no longer exists in the form they expected, and 84% of practitioners and 80% of educators say entry-level roles have changed significantly in three to five years, roughly the length of a degree; the page summarises the findings and the full report is free with an email sign-up.",
+      "why": "It puts numbers on a risk for any design team adopting AI: the routine work juniors used to learn on is what AI absorbs first, so if Cuemath keeps hiring junior designers, someone has to plan how they now build judgement, and the report's own answers (clearer expectations for entry-level roles, real briefs, mentoring) are a starting checklist for that."
+    }
+  ]
+}

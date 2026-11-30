@@ -12,6 +12,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Frank Chimero | frankchimero.com | 4 | Design thinking, infrequent but always worth it |
 | Julie Zhuo — The Looking Glass | lg.substack.com | 4 | Design leadership |
 | Robin Rendle | robinrendle.com | 4 | Typography, the web, essays |
+| Matt Ström-Awn | mattstromawn.com | 3 | Product designer (Stripe Dashboard, Copilot Money) who codes; practical essays on design process in the AI era. Featured 2026-11-14 and 2026-12-01. new 2026-11-30. |
 | Mark Otto (Pierre Computer Company) | pierre.computer/writing | 3 | Co-creator of Bootstrap; long, image-heavy craft posts on icon and design-system plumbing (Figma → code pipelines, AI-built plugins). Featured 2026-11-29. new 2026-11-28. |
 | Craig Mod | craigmod.com | 4 | Long-form craft + attention |
 | Linear Blog | linear.app/blog | 4 | Product craft from the most design-led startup |
@@ -83,6 +84,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Yu-kai Chou | yukaichou.com | 3 | Creator of the Octalysis gamification framework; writes on motivation design, AI × engagement. new 2026-09-16. |
 | Khan Academy Blog | blog.khanacademy.org | 3 | Primary source from the closest K-12 math-practice peer: motivation design (Missions, Gems, class goals), Khanmigo AI-tutor behaviour. Skip the curriculum/course announcements. new 2026-11-09. |
 | EdWorkingPapers (Annenberg, Brown) | edworkingpapers.com | 3 | Working papers in education research; randomised trials and meta-analyses on math practice apps and AI tutoring. Unreviewed, so state that in the why. Featured 2026-11-23 and 2026-11-26. new 2026-11-25. |
+| Bill McCallum — Mathematical Musings | mathematicalmusings.substack.com | 3 | Lead writer of the Common Core maths standards, co-founder of Illustrative Mathematics; short pieces on what maths education is for. Featured 2026-12-01. new 2026-11-30. |
 
 ## Design × AI
 | Source | URL | Score | Notes |
