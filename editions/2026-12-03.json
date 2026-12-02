@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "id": "2026-12-03-1",
+      "title": "Google’s AI Overview Is Killing Math Practice Software",
+      "url": "https://danmeyer.substack.com/p/googles-ai-overview-is-killing-math",
+      "source": "Mathworlds (Dan Meyer)",
+      "lane": "voices",
+      "summary": "Maths-education writer Dan Meyer took a sample of Khan Academy practice problems across 12 grade levels, selected everything on each page without reading it, pasted it into Google, and found that for 88% of them the AI summary at the top of the results handed back the right answer with no thinking required; the problems that held up asked for something other than picking an option or typing a number (like plotting points on a graph), or had pictures whose written descriptions for blind students didn't get copied along.",
+      "why": "It's a ten-minute audit Cuemath can run on MathGym tomorrow: multiple-choice and type-a-number questions made up 84% of his sample and were the most exposed, so answer format becomes a product decision, and he names a real design dilemma (the image descriptions written for accessibility are what let the AI read the diagram) plus a fix that plays to Cuemath's tutors, asking students to explain how they solved a few problems to a person; he writes curriculum for Amplify, a competitor, and says so."
+    },
+    {
+      "id": "2026-12-03-2",
+      "title": "Here’s Everything That Makes 2026 Wrapped Your Most Personal Soundtrack Yet",
+      "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
+      "source": "Spotify Newsroom",
+      "lane": "news",
+      "summary": "Spotify's own rundown of this year's Wrapped, the end-of-year recap that turns each listener's stats into a swipeable story, released today: new collectible trading cards for your top five artists, six playful 'Sound Status' listener types, 'Listening Receipts' that show exactly how each top list was worked out, a guess-before-the-reveal Listening Age, and Wrapped Party, a group game where friends get 24 hours to join, take a pop quiz on each other's listening and win charms for a shared group chain.",
+      "why": "Wrapped is the best-known example of turning someone's own usage data into something they want to share (Spotify says over 300 million people engaged last year), and nearly every new mechanic translates to a Cuemath end-of-year or new-belt recap: trading cards for a child's strongest topics, a guess-then-reveal moment, receipts that make a ranking feel earned rather than arbitrary, and a play-on-your-own-time group game that would suit a class or a family."
+    },
+    {
+      "id": "2026-12-03-3",
+      "title": "Brand as Infrastructure",
+      "url": "https://pauljun.substack.com/p/brand-as-infrastructure",
+      "source": "Kimchi & Gabagool (Paul Jun)",
+      "lane": "essay",
+      "summary": "Paul Jun, who leads the brand team at the finance company Ramp, explains how he took his two senior brand designers off decks and whitepapers: contractors picked up the production work, one designer built an AI tool that automated about 90% of the whitepapers, and an internal Slack bot now makes on-brand decks, one-pagers and graphics by following rules and top-quality approved examples the team keeps in Figma, so a marketer could self-serve over 80% of the UK launch assets while designers kept the hand-crafted work.",
+      "why": "It's a working operating model for a design lead whose brand team is buried in production requests, down to the uncomfortable details: an AI tool that gets people only 80% of the way fails because they go back to asking a designer, and every finished hand-crafted piece gets fed back in as a new example, so it's directly usable when deciding which Cuemath brand and marketing work to hand to AI and which to protect."
+    },
+    {
+      "id": "2026-12-03-4",
+      "title": "Arc’teryx launches its circular platform System 0™, designed by TEACHER",
+      "url": "https://the-brandidentity.com/project/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher",
+      "source": "The Brand Identity (TEACHER)",
+      "lane": "inspiration",
+      "summary": "A write-up of the website the studio TEACHER built for System 0, outdoor brand Arc'teryx's five-stage plan for making clothes that can be repaired and recycled, where a single infinity-loop symbol stays fixed on screen as logo, menu and 'you are here' marker, animates to each stage as you hover over it, and leads from the last chapter back round to the first.",
+      "why": "It's a polished answer to a problem Cuemath's belt system has: showing a learner a multi-stage journey at a glance, where they are in it and what comes next, with one persistent symbol doing the job of navigation and progress bar at once."
+    },
+    {
+      "id": "2026-12-03-5",
+      "title": "The web is losing its personality",
+      "url": "https://ishadeed.com/article/web-personality/",
+      "source": "Ahmad Shadeed",
+      "lane": "essay",
+      "summary": "An interactive essay by design engineer Ahmad Shadeed on why so many 2026 websites look the same: he has an AI build a landing page in one go, lets you swap it between a fintech, a coffee roaster and a dry cleaner to show nothing but the words change, names the giveaway habits (a small pill-shaped label above every headline, gradient text, blurry colour blobs, headlines that fade in from a blur, 'No fluff. No…' copy), traces the sameness back to the Bootstrap template era, then rebuilds a coffee shop's page starting from its content and brand, ending with a hero shaped like a coffee bag from his sketchbook.",
+      "why": "As more of Cuemath's marketing pages and screens start life as AI drafts, this is a shareable list of AI-default tells to call out in design reviews, and his rebuild order (write the content, ask what the brand would look like as a character, then add one idea only this brand would have) is a practical way to keep Cuemath looking like Cuemath."
+    },
+    {
+      "id": "2026-12-03-6",
+      "title": "Firaxis Games",
+      "url": "https://www.pentagram.com/work/firaxis-games",
+      "source": "Pentagram (Jody Hudson-Powell & Luke Powell)",
+      "lane": "inspiration",
+      "summary": "Pentagram's case study of the new identity for Firaxis, the studio behind the Civilization strategy games, built on the idea that the player is the axis the game worlds turn around: a four-pointed spark inside a swirl of fire that the studio insisted must be drawable from memory with a pen, tested at the 20-pixel size of a Discord icon, plus a 'font' made of fire shapes rather than letters that never repeats across a block of text.",
+      "why": "Firaxis owns gaming's most famous 'one more turn' pull, and the two tests behind this logo (can someone draw it from memory, does it survive at 20 pixels) are a ready-made brief for Cuemath's belt badges and app icon, which also have to read at tiny sizes and stick in a child's head."
+    }
+  ]
+}
