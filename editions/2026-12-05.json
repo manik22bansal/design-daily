@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "id": "2026-12-05-1",
+      "title": "Why Riot Wants You to Put Teamfight Tactics Down",
+      "url": "https://www.deconstructoroffun.com/blog/why-riot-wants-you-to-put-teamfight-tactics-down",
+      "source": "Deconstructor of Fun (Jen Donahoe)",
+      "lane": "voices",
+      "summary": "Jen Donahoe, who ran marketing when Riot launched its strategy game Teamfight Tactics, interviews game director Peter Whalen about designing a game players are meant to leave and come back to: no fear-of-missing-out mechanics, shorter battle passes, a brand-new set of content every four months that gives lapsed players a dated reason to return, and a store that sells only looks, never power, for a game now past 300 million players.",
+      "why": "Kids drift out of maths practice over holidays and exam weeks whatever you do, and this is a worked alternative to streak guilt for MathGym: Riot's test is 'how does the player feel on the way out?', comeback moments go on a calendar players can learn, and the number of lapsed players who return at each one is tracked and funded as its own goal."
+    },
+    {
+      "id": "2026-12-05-2",
+      "title": "What I check before shipping AI-generated UI",
+      "url": "https://karlkoch.me/writing/what-i-check-before-shipping-ai-generated-ui/",
+      "source": "Karl Koch (DuckDuckGo)",
+      "lane": "essay",
+      "summary": "Karl Koch, a design engineer at DuckDuckGo, built a Claude Code (AI coding assistant) setup that lets designers describe a change and have the AI make it in the real search-results code, and explains what he checks before trusting the result: the AI must build it, take before-and-after screenshots and write a short report, then he starts from what the user is trying to do, deliberately breaks one interaction (search results arriving out of order) and tries it with only a keyboard, a screen reader, bigger text and reduced motion.",
+      "why": "Cuemath designers will increasingly ship AI-built changes into real product code, and this is a review checklist the team can adopt as-is, plus the guardrails he built into the tool (a limit on how many files it may touch, shared design tokens instead of one-off colour and spacing values, hard stops before anything reaches production) and an honest admission that a deliberately misleading request still slipped past them."
+    },
+    {
+      "id": "2026-12-05-3",
+      "title": "Companies Are Cutting Design Budgets to Pay for AI—and It’s Costing Them",
+      "url": "https://hbr.org/2026/12/companies-are-cutting-design-budgets-to-pay-for-ai-and-its-costing-them",
+      "source": "Harvard Business Review (Benedict Sheppard)",
+      "lane": "essay",
+      "paid": true,
+      "summary": "Benedict Sheppard, a co-author of McKinsey's 2018 study on the business value of design, shows that the number of the world's 100 largest companies with a senior design leader on the top team fell from about 40 in 2020 to about 24 by mid-2026 as money moved to AI, then reruns the analysis for 2021–2026 and finds design-led companies still grow revenue roughly twice as fast as their industry peers.",
+      "why": "It's ammunition for arguing that Cuemath's design investment should grow alongside its AI spend, with numbers a design lead can quote (of 103 publicly announced AI-agent roll-outs, over 80% named no people, transformation or design leader; design jobs that mention AI advertise about 11% more pay) and pointed advice to 'own the last 20%' of polish that AI-made work lacks; HBR lets non-subscribers read a couple of articles before its paywall kicks in."
+    },
+    {
+      "id": "2026-12-05-4",
+      "title": "Inside Shopify’s 2026 BFCM skate game",
+      "url": "https://shopify.engineering/bfcm-skate-game",
+      "source": "Shopify Engineering",
+      "lane": "inspiration",
+      "summary": "For Black Friday weekend Shopify put its live global sales dashboard inside a multiplayer skateboarding game that runs in a phone or laptop browser at under 20MB, and this behind-the-scenes post shows how: hand-built 3D art with a slightly wobbly hand-drawn outline, sales data on billboards around the park, eight quests and eight challenges, and controls that predict your jump, land you on the best spot and perform tricks for you.",
+      "why": "It's a craft benchmark for game feel in a practice app: the auto-assist makes a total beginner look skilled from the first jump, which is the feeling MathGym wants in a child's first minutes, and squeezing all of it into 20MB that still runs on phones is the constraint Cuemath faces with kids on modest devices."
+    },
+    {
+      "id": "2026-12-05-5",
+      "title": "An Empirical Science",
+      "url": "https://fivetwelvethirteen.substack.com/p/an-empirical-science",
+      "source": "Five Twelve Thirteen (Dylan Kane)",
+      "lane": "essay",
+      "summary": "Maths teacher Dylan Kane describes how Zig Engelmann built his Direct Instruction programmes (tightly scripted, carefully sequenced teaching) by field-testing every lesson for years and changing it whenever students didn't learn, from teaching the easily confused 'b' and 'd' far apart to weaving several topics through each lesson for spaced practice, then argues that America's 'high-quality curriculum' label mostly checks whether materials match the standards, not whether students learn from them.",
+      "why": "It treats curriculum as a product with a test loop (did they learn it, and if not, what changes next time), which is how MathGym's question sequences can be judged, and it lands a sharp product point in a footnote: Engelmann's programmes won on learning but lost on adoption, in about 150 schools in 2000 against 1,100 for a similar scripted programme, so effectiveness alone doesn't get a learning product used."
+    },
+    {
+      "id": "2026-12-05-6",
+      "title": "Apple reveals the winners of the 2026 App Store Awards",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+      "source": "Apple Newsroom",
+      "lane": "news",
+      "summary": "Apple's App Store editors picked 17 apps and games of the year from 45 finalists: (Not Boring) Camera won iPhone App of the Year, Things 3 won on Mac and the design tool Mockup on iPad, and six 'Cultural Impact' winners include Unedo, a Spanish-learning app built around the language's regional variations, and Tiny Bookshop, a game about recommending books to a town of readers.",
+      "why": "It's the year's most-watched app-design scorecard: the top iPhone prize went to Andy Allen's Not Boring Software, the studio known for giving everyday utilities personality, for 'colorful design and delightful effects', and the only learning app among the 17 winners, Unedo, was picked for cultural depth, which together make a ready-made benchmark and download list for the Cuemath app team."
+    },
+    {
+      "id": "2026-12-05-7",
+      "title": "How Roleplay moved Shuffle’s identity from fintech to hospitality",
+      "url": "https://the-brandidentity.com/project/how-roleplay-moved-shuffles-identity-from-fintech-to-hospitality",
+      "source": "The Brand Identity (Roleplay)",
+      "lane": "inspiration",
+      "summary": "A write-up of London studio Roleplay's rebrand of Shuffle, a UK app where members pay £2.99 a month and get between 5% and 100% of their restaurant bill back at random: the logo is the German traffic-light man redrawn mid-stride, photos start stacked and fan out like a freshly shuffled deck, and a condensed, sign-like typeface (Baton) leads.",
+      "why": "Cuemath has the same two-audience problem, playful for the child and credible for the paying parent, and Shuffle's CEO describes a system that handles exactly that ('bold and playful on a bus shelter, and calm and credible when someone's reading their repayment summary'), while the fanning-deck motion shows how to make a random reward feel like part of the brand, useful for how Cuemath presents surprise rewards."
+    }
+  ]
+}

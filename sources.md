@@ -43,7 +43,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Savee | savee.com | 3 | Visual reference |
 | httpster | httpster.net | 3 | Web design showcase |
 | Awwwards | awwwards.com | 2.5 | High volume, uneven; only jury favourites |
-| The Brand Identity | the-brandidentity.com | 3 | Free, detailed identity and digital-brand write-ups with studio quotes; a free alternative to Brand New. Featured 2026-11-29 and 2026-12-03. new 2026-12-02. |
+| The Brand Identity | the-brandidentity.com | 3 | Free, detailed identity and digital-brand write-ups with studio quotes; a free alternative to Brand New. Featured 2026-11-29, 2026-12-03 and 2026-12-05. new 2026-12-02. |
 | Pentagram (work) | pentagram.com/work | 3 | The studio's own case studies; primary source for its identity work. Featured 2026-11-29 and 2026-12-03. new 2026-12-02. |
 
 ## Industry news & trends
@@ -90,6 +90,8 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | EdWorkingPapers (Annenberg, Brown) | edworkingpapers.com | 3 | Working papers in education research; randomised trials and meta-analyses on math practice apps and AI tutoring. Unreviewed, so state that in the why. Featured 2026-11-23 and 2026-11-26. new 2026-11-25. |
 | Bill McCallum — Mathematical Musings | mathematicalmusings.substack.com | 3 | Lead writer of the Common Core maths standards, co-founder of Illustrative Mathematics; short pieces on what maths education is for. Featured 2026-12-01. new 2026-11-30. |
 | Dan Meyer — Mathworlds | danmeyer.substack.com | 3 | Maths-education writer who develops curriculum at Amplify (a competitor; he discloses it); hands-on tests of AI and maths practice software. Featured 2026-11-14 and 2026-12-03. new 2026-12-02. |
+| Dylan Kane — Five Twelve Thirteen | fivetwelvethirteen.substack.com | 3 | Working maths teacher; practical pieces on curriculum design, sequencing and what evidence says works. Featured 2026-12-05. new 2026-12-04. |
+| Deconstructor of Fun | deconstructoroffun.com | 3 | Games-industry analysis and podcast (Michail Katkoff); operator write-ups on retention, live ops and motivation design from people who built the games. Featured 2026-12-05. new 2026-12-04. |
 
 ## Design × AI
 | Source | URL | Score | Notes |
@@ -98,6 +100,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Shape of AI | shapeof.ai | 4 | UX patterns for AI products (Emily Campbell) |
 | Jakob Nielsen — UX Tigers | uxtigers.com | 3.75 | AI + UX, research-grounded, opinionated. ⭐ 2026-07-04: star on "Intentmaking, Sensemaking" (2026-06-20-5). |
 | The Ambitious Designer | ambitiousdesigner.substack.com | 3 | Pseudonymous solo designer on an engineering team; concrete writing on running a design system through the files AI coding agents read. new 2026-11-25. |
+| Karl Koch | karlkoch.me/writing | 3 | Design engineer at DuckDuckGo; concrete posts on reviewing and shipping AI-built UI, from inside a team letting designers change real code through Claude Code. Featured 2026-12-05. new 2026-12-04. |
 
 ## Retired / do not cite
 | Source | Why |
