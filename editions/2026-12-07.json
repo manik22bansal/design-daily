@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "id": "2026-12-07-1",
+      "title": "Rethinking the Order of Operations",
+      "url": "https://juliepottinger1.substack.com/p/rethinking-the-order-of-operations",
+      "source": "Julie Pottinger (Substack)",
+      "lane": "essay",
+      "summary": "Julie Pottinger, a former sixth-grade maths teacher, argues that drilling the order of operations (PEMDAS, the 'brackets first, then powers…' rule) causes the very mistakes it's meant to prevent, such as adding before subtracting because A comes before S in the mnemonic, and that children should learn to read an expression's structure instead: a minus sign belongs to the number after it, and brackets mean 'this is one thing', not 'do this first'.",
+      "why": "It reads like a brief for MathGym's order-of-operations practice: she shows that standard worksheets over-represent expressions where you do the last operation first (training the wrong habit) and that expressions written from a real task, like finding the area of a shape built from smaller shapes, need no rules at all; Bill McCallum, lead writer of the US Common Core maths standards, backed the argument on his own Substack this week."
+    },
+    {
+      "id": "2026-12-07-2",
+      "title": "The More We Automate, the Harder the Human’s Job Gets",
+      "url": "https://ambitiousdesigner.substack.com/p/ironies-of-automation-ai-agents",
+      "source": "The Ambitious Designer (Substack)",
+      "lane": "essay",
+      "summary": "A pseudonymous product designer applies a 1983 psychology paper, Lisanne Bainbridge's 'Ironies of Automation', to AI agents: the more routine work software takes over, the rarer and harder the moments it hands back to a person become, and the post uses Claude Code's permission prompts (people approving 30-plus actions in a row without reading them) and its later 'plan mode' to show how to design that hand-back moment.",
+      "why": "Two uses at Cuemath: an AI tutor that meets a stuck child should hand over to a human tutor early and with a shift-change style briefing ('I'm not sure about this one' at step two, not 'I give up' at step nine), and for the design team's own AI workflow it closes with three habits worth adopting: keep doing some work end to end yourself, predict what a good answer looks like before reading the AI's, and learn where your tools tend to break."
+    },
+    {
+      "id": "2026-12-07-3",
+      "title": "How to prevent drift in your design system",
+      "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+      "source": "Figma Blog (TJ Pitre)",
+      "lane": "essay",
+      "summary": "TJ Pitre, who works on AI and design systems at Figma and co-created a course on the subject with Brad Frost, explains 'drift': a component that looks right in Figma has quietly lost its link to the shared colour and spacing values (design tokens), so an AI agent turning it into code copies the hard-coded values, and he lists five layers of context an agent needs: tokens, components, how components combine, product rules, and engineering conventions.",
+      "why": "It's a start-small plan for CueDesign before more of it is built by AI agents: audit one component's token links across every state, point the agent at the existing coded version, turn any correction you keep repeating into a written rule or an automatic check, and run his test of deliberately breaking one link to see whether the agent copies the mistake; it's Figma's own blog, so it plugs Figma's MCP server (the connector that feeds design files to AI tools), but the method stands without it."
+    },
+    {
+      "id": "2026-12-07-4",
+      "title": "There are too many yearly app recaps",
+      "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+      "source": "The Verge (Emma Roth)",
+      "lane": "news",
+      "summary": "The Verge's weekly Stepback newsletter traces year-end app recaps from Facebook's 2012 Year in Review (which cheerfully resurfaced users' tragedies) through Spotify Wrapped to this year's copycats, including Duolingo, Chipotle, LinkedIn, Tinder and a Dunkin recap that told one customer they'd visited 352 times, about $1,899 of spending by The Verge's maths.",
+      "why": "If Cuemath does a year-end recap for kids and parents, this is the list of ways they backfire (reminding people how closely they're tracked, surfacing numbers that sting, fatigue now every app has one), which for a maths app means choosing progress a child is proud of over minutes logged, fees or missed weeks; it's the sceptical counterpart to Spotify's own Wrapped write-up in the 12-03 edition."
+    },
+    {
+      "id": "2026-12-07-5",
+      "title": "Planes, trains and automaticity",
+      "url": "https://bennettt.substack.com/p/planes-trains-and-automaticity",
+      "source": "Running the Room (Tom Bennett)",
+      "lane": "essay",
+      "summary": "Tom Bennett, founder of the researchED teacher conferences and England's school behaviour adviser to the Department for Education from 2015, uses airline boarding (status groups, early boarding for families) to show how institutions make good behaviour easy and what rewards really signal: prestige can't be handed out, only observed, and careless rewards teach the wrong lesson, like letting the first child packed away leave first so the careful tidiers always leave last.",
+      "why": "Belts, XP and leaderboards are MathGym's boarding groups, and Bennett's tests transfer directly: does a reward signal what Cuemath actually values (careful reasoning, or just speed?), is the status visible to the people it should matter to, and could an expected prize weaken interest in maths a child already enjoys, where informative feedback strengthens it."
+    },
+    {
+      "id": "2026-12-07-6",
+      "title": "Creating Beveled Corners with “corner-shape”",
+      "url": "https://www.joshwcomeau.com/css/bevel-corners/",
+      "source": "Josh W. Comeau",
+      "lane": "inspiration",
+      "summary": "Josh Comeau, a front-end developer known for interactive tutorials, walks through corner-shape, a new web styling property that cuts a box's corners into bevels or 'squircles' instead of plain rounded curves, with live editable demos and the tricks behind the retro sci-fi buttons in his Button Sounds project (a kit of click sound effects for buttons).",
+      "why": "MathGym's game-like UI (badges, belt chips, chunky pressable buttons) usually ships as exported images, and this shows those shapes drawn in code so they stay crisp and can take design-system colours; it works only in Chrome-family browsers today (Safari and Firefox have it in beta) and falls back to ordinary rounded corners elsewhere, so it's safe to try."
+    }
+  ]
+}

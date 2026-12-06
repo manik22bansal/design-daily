@@ -15,6 +15,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Matt Ström-Awn | mattstromawn.com | 3 | Product designer (Stripe Dashboard, Copilot Money) who codes; practical essays on design process in the AI era. Featured 2026-11-14 and 2026-12-01. new 2026-11-30. |
 | Mark Otto (Pierre Computer Company) | pierre.computer/writing | 3 | Co-creator of Bootstrap; long, image-heavy craft posts on icon and design-system plumbing (Figma → code pipelines, AI-built plugins). Featured 2026-11-29. new 2026-11-28. |
 | Ahmad Shadeed | ishadeed.com | 3 | Design engineer; long interactive CSS and web-design essays with live demos. Featured 2026-12-03 ("The web is losing its personality"). new 2026-12-02. |
+| Josh W. Comeau | joshwcomeau.com | 3 | Front-end developer and teacher; long interactive CSS tutorials with live editable demos, often on playful UI. The 2026-12-07 pick ends with a course plug. Featured 2026-12-07. new 2026-12-06. |
 | Paul Jun — Kimchi & Gabagool | pauljun.substack.com | 3 | Leads brand at Ramp; writes on running a brand team with AI agents ("Brand as Software" series). Featured 2026-12-03. new 2026-12-02. |
 | Craig Mod | craigmod.com | 4 | Long-form craft + attention |
 | Linear Blog | linear.app/blog | 4 | Product craft from the most design-led startup |
@@ -92,6 +93,8 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Dan Meyer — Mathworlds | danmeyer.substack.com | 3 | Maths-education writer who develops curriculum at Amplify (a competitor; he discloses it); hands-on tests of AI and maths practice software. Featured 2026-11-14 and 2026-12-03. new 2026-12-02. |
 | Dylan Kane — Five Twelve Thirteen | fivetwelvethirteen.substack.com | 3 | Working maths teacher; practical pieces on curriculum design, sequencing and what evidence says works. Featured 2026-12-05. new 2026-12-04. |
 | Deconstructor of Fun | deconstructoroffun.com | 3 | Games-industry analysis and podcast (Michail Katkoff); operator write-ups on retention, live ops and motivation design from people who built the games. Featured 2026-12-05. new 2026-12-04. |
+| Julie Pottinger | juliepottinger1.substack.com | 3 | Former sixth-grade maths teacher; argues for teaching expression structure and terms instead of PEMDAS, with worked examples. Featured 2026-12-07. new 2026-12-06. |
+| Tom Bennett — Running the Room | bennettt.substack.com | 3 | Founder of researchED, DfE school behaviour adviser from 2015; essays on behaviour, routines and what school rewards signal. Long and digressive, so feature the concrete ones. Featured 2026-12-07. new 2026-12-06. |
 
 ## Design × AI
 | Source | URL | Score | Notes |
@@ -99,7 +102,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Luke Wroblewski | lukew.com | 4 | Practitioner writing on AI + product/design, primary source |
 | Shape of AI | shapeof.ai | 4 | UX patterns for AI products (Emily Campbell) |
 | Jakob Nielsen — UX Tigers | uxtigers.com | 3.75 | AI + UX, research-grounded, opinionated. ⭐ 2026-07-04: star on "Intentmaking, Sensemaking" (2026-06-20-5). |
-| The Ambitious Designer | ambitiousdesigner.substack.com | 3 | Pseudonymous solo designer on an engineering team; concrete writing on running a design system through the files AI coding agents read. new 2026-11-25. |
+| The Ambitious Designer | ambitiousdesigner.substack.com | 3 | Pseudonymous solo designer on an engineering team; concrete writing on running a design system through the files AI coding agents read. Featured 2026-11-26 and 2026-12-07. new 2026-11-25. |
 | Karl Koch | karlkoch.me/writing | 3 | Design engineer at DuckDuckGo; concrete posts on reviewing and shipping AI-built UI, from inside a team letting designers change real code through Claude Code. Featured 2026-12-05. new 2026-12-04. |
 
 ## Retired / do not cite
