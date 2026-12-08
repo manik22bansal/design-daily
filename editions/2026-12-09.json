@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-09",
+  "items": [
+    {
+      "id": "2026-12-09-1",
+      "title": "As Google Ties Search to AI, Districts Search for Ways to Escape",
+      "url": "https://www.the74million.org/article/as-google-ties-search-to-ai-districts-search-for-ways-to-escape/",
+      "source": "The 74 (Greg Toppo)",
+      "lane": "news",
+      "summary": "A report from the US education news site The 74 on how school districts are reacting now that Google won't offer Search to schools without its AI answers switched on: Los Angeles has suspended AI Overviews for students, Seattle and Charlotte block them, a Michigan school IT director has published a free 'Hide AI Overview' browser extension, and 37 members of Congress have asked US regulators to investigate.",
+      "why": "It's the next chapter of Dan Meyer's 3 Dec piece on AI answers killing maths practice: Common Sense Media found Google's AI Mode completed 100% of the young students' homework it was tested on, Google's fix is a step-by-step 'guided learning' mode that sits right on top of what MathGym does, and New York's schools chancellor ('I don't want Guided Learning from a chatbot, I want real learning from a teacher') is voicing the parent and school mood that Cuemath's human tutors can speak to."
+    },
+    {
+      "id": "2026-12-09-2",
+      "title": "Do AI models design apps that look native?",
+      "url": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a",
+      "source": "UX Collective (Mathieu Poli)",
+      "lane": "essay",
+      "summary": "Designer Mathieu Poli asked six AI models (two each from Anthropic, OpenAI and Google) to mock up the same three phone apps, with and without naming the platform, then measured all 483 screens against Apple's and Google's own rules for how standard buttons, bars and text should look; the models draw phone design as it was a few years ago, so 'Android' gets Google's 2021 style, 'iPhone' barely changes anything, and almost none use the current iOS 26 or Material 3 Expressive designs.",
+      "why": "Two concrete checks for anyone on the team generating screens with AI: the models default to body text of 11.5–13.5 points against the iPhone's standard 17, far too small for children reading maths problems, and his fix is to name each current component you want in the prompt (floating tab bar, inset sheet, 17-point body text) rather than writing 'follow platform conventions'; it's one of the few original measurements in a sea of AI-design opinion, with the dataset public on Kaggle."
+    },
+    {
+      "id": "2026-12-09-3",
+      "title": "Teach great problems like we teach great novels",
+      "url": "https://thingsdavidthinks.substack.com/p/teach-great-problems-like-we-teach",
+      "source": "Things David Thinks (David Thomas)",
+      "lane": "essay",
+      "summary": "David Thomas, a former headteacher in England, argues maths should be run like English: a 'necessary' part broken into phonics-sized steps that every pupil is tested on, with fast catch-up for anyone who falls behind (he knows of no secondary school with a maths catch-up programme like the reading ones they all run), and a 'sufficient' part, a canon of great problems such as the Towers of Hanoi or the goat, wolf and lettuce river crossing, chosen and argued over the way English departments argue over novels.",
+      "why": "Both halves map onto Cuemath: the first is the test-every-step, catch-up-fast model that practice plus tutoring can deliver, backed by how Shanghai re-teaches struggling pupils the same afternoon and Singapore screens every child on entry and runs a four-year numeracy catch-up, and the second is a ready content idea for MathGym, a named, curated set of 'great problems' playing the role of set texts."
+    },
+    {
+      "id": "2026-12-09-4",
+      "title": "Zynga’s CPO Gets Told No for a Living",
+      "url": "https://www.deconstructoroffun.com/blog/zyngas-cpo-gets-told-no-for-a-living",
+      "source": "Deconstructor of Fun (Michail Katkoff)",
+      "lane": "voices",
+      "summary": "Games-industry veteran Michail Katkoff (Zynga, Supercell, Rovio) writes up his podcast with Scott Koenigsberg, Zynga's chief product officer since 2021, adding his own pushback: what a central product team is for, why forcing 'the Zynga way' on acquired studios failed in every one of more than 20 deals, and how product managers' work changes once AI writes the data queries.",
+      "why": "Two things to take to MathGym's XP and belts: early Words With Friends added a weekly points meter with no reward attached and moves rose 10–20%, spiking every Sunday night before the reset, a cheap test worth copying, and Koenigsberg's 'Proven, Better, New' rule says to nail the 10–15 game systems players already know before inventing better ones; Katkoff's worry that juniors who skip the grunt work never learn what a healthy system looks like applies to junior designers working with AI too."
+    },
+    {
+      "id": "2026-12-09-5",
+      "title": "TEACHER designs and builds the digital archive of The Surfer’s Journal",
+      "url": "https://the-brandidentity.com/project/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal",
+      "source": "The Brand Identity (TEACHER)",
+      "lane": "inspiration",
+      "summary": "Portland studio TEACHER turned 34 years of a print surf magazine (almost 2,000 features) into a members' website that keeps the print grid and the magazine's Optimo typefaces, with seven opening-layout templates standing in for the page-turn, a photos-first view copied from how readers flick through the print issue, and curated collections that cut across issues.",
+      "why": "It's an honest account of splitting a big content move between AI and editors: a custom tool built on Claude, ChatGPT and Python pulled text and images out of InDesign files and flat scans, editors hand-checked the photo captions and credits the models kept getting wrong, and pages with awkward layouts were deliberately left out, which is the playbook for moving any library of old PDFs into an app; the print-to-screen type decisions are a strong reference for editorial pages too."
+    }
+  ]
+}
