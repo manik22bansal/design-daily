@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "id": "2026-12-11-1",
+      "title": "Five Ways We’ll Know AI Tutors Are Ready for Primetime",
+      "url": "https://danmeyer.substack.com/p/five-ways-well-know-ai-tutors-are",
+      "source": "Mathworlds (Dan Meyer)",
+      "lane": "voices",
+      "summary": "Maths-education writer Dan Meyer (who builds curriculum products at Amplify) answers Netflix co-founder Reed Hastings' prediction, made at a Stanford summit, that $1-an-hour AI tutors will take over academic teaching, by setting clips of real tutoring beside today's AI tutors and naming five things the AI still can't do.",
+      "why": "His five tests are a ready checklist for any AI help in MathGym: know when to step in uninvited, make warm demands, refuse to cave on 'I don't know' (his third 'IDK' on a coordinate problem got him the answer 'with a bow') while moving on fast after a right answer, respond on the student's own screen rather than in a chat beside it, and use the child's local world; and his closing bet, that kids' appetite for relationship far outruns their appetite for intelligence, is the case for Cuemath's human tutors."
+    },
+    {
+      "id": "2026-12-11-2",
+      "title": "Discoverability: A Feature Users Can’t Find Doesn’t Exist",
+      "url": "https://www.uxtigers.com/post/discoverability",
+      "source": "Jakob Nielsen — UX Tigers",
+      "lane": "essay",
+      "summary": "A long essay by usability pioneer Jakob Nielsen on why people only use a small slice of any product (AutoCAD ships about 2,000 commands; its users guessed it had 367 and mostly use 31 to 40), splitting discovery into three steps (learning a feature exists, finding it, working out how to use it) and setting out fixes for each, including how AI changes them.",
+      "why": "Three sections map straight onto MathGym: a University of Washington study of 45,000+ players found game tutorials only raised play time in the most complex of three games (a check on multi-step onboarding for kids), 'padlock spam' explains how lock icons on paid features teach users to stop tapping anything unfamiliar (his fix is a time-boxed trial of the full product), and his rule to 'announce at the moment of relevance, not the moment of release' is a usable test for where a new practice feature should introduce itself."
+    },
+    {
+      "id": "2026-12-11-3",
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "url": "https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "source": "Smashing Magazine (Luke Murphy, zeroheight)",
+      "lane": "essay",
+      "summary": "Luke Murphy, design advocate at the documentation tool zeroheight (which sponsored the piece), reports on about 1,000 runs of his free tool DS ARC, which sends an AI agent to read a design system's documentation (a team's shared rulebook of interface parts) and answer what a developer would ask: which component to use, what settings it takes, which colour value is the border.",
+      "why": "It shows CueDesign where to spend effort before AI coding tools build more of Cuemath's screens: the agents failed on missing writing more than missing plumbing (three of four mature systems couldn't list a component's settings, and repeat answers to the same question shared only 28 to 61% of their words), and the fixes are cheap: label each rule must or should, write down the combinations that aren't allowed, and name the actual keys instead of saying 'keyboard accessible'."
+    },
+    {
+      "id": "2026-12-11-4",
+      "title": "There weren’t any graphic design books that included kids – so Loredana Bontempi made her own",
+      "url": "https://www.itsnicethat.com/articles/loredana-bontempi-set-margins-doing-design-with-kids-publication-project-101226",
+      "source": "It's Nice That (Loredana Bontempi)",
+      "lane": "inspiration",
+      "summary": "It's Nice That interviews Milan designer Loredana Bontempi (of studio Frakas) about Doing Design With Kids, a 240-page book from Set Margins that collects art and design activities studios such as Studio Yukiko, Studio Mut and Hato Press really do with their own children, each tested with her son Carlo, who invented some of them.",
+      "why": "Her brief is the word 'with': she rejects activities that 'keep kids busy while we do something else' and wants ones where the child's ideas change the result and the adult plays rather than supervises, a sharp test for any parent-and-child moment in Cuemath; and Studio Yukiko's 'Every tree, every pigeon, every rock' (pick one repeating object and hunt every example of it) is an early-maths noticing exercise dressed as play."
+    },
+    {
+      "id": "2026-12-11-5",
+      "title": "Making Connections",
+      "url": "https://fivetwelvethirteen.substack.com/p/making-connections",
+      "source": "Five Twelve Thirteen (Dylan Kane)",
+      "lane": "essay",
+      "summary": "Maths teacher Dylan Kane argues that conceptual understanding isn't a lesson style such as explorations or manipulatives but the web of links a student builds between ideas, and shows it with worked examples: 9 × 2 = 18 tied to 18 ÷ 9, factor pairs and 10 × 2 − 2; 703 − 599 split into 703 − 700, 700 − 600 and 600 − 599; and 5x = 15 tied back to the times table.",
+      "why": "It's a design rule for MathGym's question sequences: his favourite tool is 'a simple sequence of related problems, then a prompt or some explicit teaching to help students notice the connections between them', which a practice app can build directly, and his warning that 'a manipulative can distract as easily as it can help' is a fair check on any interactive maths visual Cuemath ships."
+    },
+    {
+      "id": "2026-12-11-6",
+      "title": "New York Philharmonic swaps its tilted monogram for a brand that belongs to the street",
+      "url": "https://www.creativeboom.com/news/new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belongs-to-the-street/",
+      "source": "Creative Boom (JKR)",
+      "lane": "inspiration",
+      "summary": "Creative Boom on branding agency JKR's new identity for the New York Philharmonic: the 2022 tilted 'NY PHIL' monogram gives way to a two-line wordmark in NYP Display, a custom typeface drawn with Commercial Type from the lettering on a 1960s Columbia Records box set, plus illustrations that redraw city objects as music (a trumpet as a subway map, a diner coffee cup with notes rising like steam).",
+      "why": "Two moves worth borrowing for Cuemath's brand: a long, stiff name turned into a flexible device ('New' and 'York' slide apart to hold a coffee cup, a crossing signal or the conductor himself), and a subject people assume is stuffy made friendly by redrawing everyday things in its own language, which is the same job as making maths feel like part of a kid's world."
+    }
+  ]
+}
