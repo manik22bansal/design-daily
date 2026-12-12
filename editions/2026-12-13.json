@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-13",
+  "items": [
+    {
+      "id": "2026-12-13-1",
+      "title": "Can This AI Tutor Turbocharge Math Learning?",
+      "url": "https://www.edweek.org/teaching-learning/opinion-can-this-ai-tutor-turbocharge-math-learning/2026/12",
+      "source": "Education Week (Rick Hess interviews Jason Roberts, Math Academy)",
+      "lane": "voices",
+      "summary": "A short interview in which education-policy writer Rick Hess asks Jason Roberts, co-founder of Math Academy (the self-paced maths platform Alpha School uses), how it works: a hand-built map of more than 5,000 linked maths topics instead of a chatbot, lessons cut so small that 95% are passed first time, and no teacher needed.",
+      "why": "It sets out a rival's motivation system in plain numbers you can put next to Cuemath's belts and XP: 1 XP is one minute of focused effort, kids must hit a daily XP goal to move on, a diagnostic places them first, and reviews target whatever they're forgetting fastest. Roberts also admits the evidence so far is 'mostly anecdotal' and that it doesn't work for kids who can't read near grade level, which is exactly where a human coach earns their place."
+    },
+    {
+      "id": "2026-12-13-2",
+      "title": "1,460 app onboarding flows: what the long ones do differently, and why",
+      "url": "https://mobbin.com/blog/the-long-onboarding-a-study-of-1-460-flows",
+      "source": "Mobbin",
+      "lane": "essay",
+      "summary": "A data study from Mobbin, the app-screenshot library, that counts every onboarding screen across 986 apps: the average is 25, education apps average 29, Duolingo runs 76, and the study explains why some very long sign-up flows still feel short (published in July, never featured here).",
+      "why": "Its five tricks (a progress bar, questions about the person, reflecting their answers back to them, an early taste of the product, and a plan built from the answers) map straight onto a MathGym first run or a trial-class booking: Duolingo places you and has you in a tiny first lesson by screen 12. And 71% of apps that ask for money during onboarding never ask the user a single question first, a useful warning for the moment the free Cuemath app pitches paid coaching."
+    },
+    {
+      "id": "2026-12-13-3",
+      "title": "Your Research Repo Is the Persona",
+      "url": "https://ambitiousdesigner.substack.com/p/ai-personas-customer-research",
+      "source": "The Ambitious Designer (Substack)",
+      "lane": "essay",
+      "summary": "A step-by-step guide from a solo designer on an engineering team: keep all your customer research (interview transcripts, support tickets, usage data) in one folder, have an AI agent break it into small quotable observations, build personas where every trait cites that evidence, then have those personas click through your prototype and think aloud. It comes with a free starter folder and copy-paste prompts.",
+      "why": "It's a cheap way to send five 'parents' through every version of the trial-booking or MathGym flow before a real family sees it. It's also honest about the catch that matters most for a consumer kids' product: AI personas almost never give up, so treat every spot where one struggled as a spot where a real parent or child would have left."
+    },
+    {
+      "id": "2026-12-13-4",
+      "title": "Only connect",
+      "url": "https://mathematicalmusings.substack.com/p/only-connect",
+      "source": "Mathematical Musings (Bill McCallum)",
+      "lane": "essay",
+      "summary": "Bill McCallum, lead writer of the US Common Core maths standards, asks what maths teaching is for now that AI can do all of school maths. His answer: the connections a student builds in their own head, which tie knowing a procedure to understanding why it works.",
+      "why": "It gives Cuemath a sharp test for any AI hint or worked solution. The warning he quotes is that AI produces 'reasons without understanding': a student can hand in flawless explanations without having made a single connection. So a MathGym helper should get the child to rebuild or argue with a step, not just read a tidy explanation. It also builds on Dylan Kane's 'Making Connections' from the last edition."
+    },
+    {
+      "id": "2026-12-13-5",
+      "title": "FIELD.IO creates Quantum Compass, a touchscreen experience for IBM",
+      "url": "https://the-brandidentity.com/project/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm",
+      "source": "The Brand Identity (FIELD.IO)",
+      "lane": "inspiration",
+      "summary": "A write-up, with designer quotes, of a touchscreen kiosk FIELD.IO built for IBM to stand beside a quantum computer: visitors answer three questions, get three real case studies picked for them, and leave with one of four 'profiles', all animated with glowing half-coloured spheres based on how a quantum bit works.",
+      "why": "The most useful lesson for Cuemath's maths animations is about checking them: IBM's scientists kept correcting the motion because 'a movement could feel right visually and still suggest the wrong thing scientifically'. The designers also built working prototypes by prompting an AI so the motion survived handover to developers, and the brand gradient doubles as a compass needle, a neat case of a brand asset doing a real interface job."
+    },
+    {
+      "id": "2026-12-13-6",
+      "title": "Can I take a shower today?",
+      "url": "https://fontsinuse.com/uses/81339/can-i-take-a-shower-today",
+      "source": "Fonts In Use (André Mezzomo)",
+      "lane": "inspiration",
+      "summary": "A free Chrome extension that estimates how much water the data centres behind your AI and streaming sites use, then tells you whether there's enough left in a 100-litre daily budget for a shower. Fonts In Use shows how one pixel-style typeface sets the look of everything, from the duck mascot to the buttons.",
+      "why": "Two ideas worth borrowing for MathGym feedback. The headline letters swell from thin to heavy with a soft bounce whenever the answer changes, using a variable font (one font file whose weight can animate smoothly). And the mascot, bubbles and buttons are all drawn from the letters' own rounded-pixel corners, a whole small design system grown from a single typeface."
+    }
+  ]
+}

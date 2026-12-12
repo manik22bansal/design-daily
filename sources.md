@@ -33,7 +33,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 ## Visual inspiration
 | Source | URL | Score | Notes |
 |---|---|---|---|
-| Mobbin | mobbin.com | 4 | Real product UI patterns |
+| Mobbin | mobbin.com | 4 | Real product UI patterns. Its blog runs long data studies built on its screen library (onboarding, streaks, dashboards); featured the 1,460-flow onboarding study 2026-12-13. |
 | Godly | godly.website | 4 | Top-tier web design |
 | siteInspire | siteinspire.com | 4 | Curated web design |
 | Minimal Gallery | minimal.gallery | 4 | Restraint done well |
@@ -44,7 +44,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Savee | savee.com | 3 | Visual reference |
 | httpster | httpster.net | 3 | Web design showcase |
 | Awwwards | awwwards.com | 2.5 | High volume, uneven; only jury favourites |
-| The Brand Identity | the-brandidentity.com | 3 | Free, detailed identity and digital-brand write-ups with studio quotes; a free alternative to Brand New. Featured 2026-11-29, 2026-12-03, 2026-12-05 and 2026-12-09. new 2026-12-02. |
+| The Brand Identity | the-brandidentity.com | 3 | Free, detailed identity and digital-brand write-ups with studio quotes; a free alternative to Brand New. Featured 2026-11-29, 2026-12-03, 2026-12-05, 2026-12-09 and 2026-12-13. new 2026-12-02. |
 | Pentagram (work) | pentagram.com/work | 3 | The studio's own case studies; primary source for its identity work. Featured 2026-11-29 and 2026-12-03. new 2026-12-02. |
 
 ## Industry news & trends
@@ -59,6 +59,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Dezeen | dezeen.com | 3 | Architecture/industrial; taste-broadening |
 | Core77 | core77.com | 3 | Industrial design |
 | Framer Blog | framer.com/blog | 3 | Web design tooling |
+| Education Week | edweek.org | 3 | US K-12 trade paper; Rick Hess's 'Straight Up' opinion blog runs short Q&As with edtech founders. Metered (a few free articles, then sign-in or subscription). Featured 2026-12-13 (Math Academy interview). new 2026-12-12. |
 | The 74 | the74million.org | 3 | US K-12 education news site; reported pieces on AI in schools, district policy and ed-tech. Featured 2026-12-09. new 2026-12-08. |
 
 ## Voices & takes
@@ -90,7 +91,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Yu-kai Chou | yukaichou.com | 3 | Creator of the Octalysis gamification framework; writes on motivation design, AI × engagement. new 2026-09-16. |
 | Khan Academy Blog | blog.khanacademy.org | 3 | Primary source from the closest K-12 math-practice peer: motivation design (Missions, Gems, class goals), Khanmigo AI-tutor behaviour. Skip the curriculum/course announcements. new 2026-11-09. |
 | EdWorkingPapers (Annenberg, Brown) | edworkingpapers.com | 3 | Working papers in education research; randomised trials and meta-analyses on math practice apps and AI tutoring. Unreviewed, so state that in the why. Featured 2026-11-23 and 2026-11-26. new 2026-11-25. |
-| Bill McCallum — Mathematical Musings | mathematicalmusings.substack.com | 3 | Lead writer of the Common Core maths standards, co-founder of Illustrative Mathematics; short pieces on what maths education is for. Featured 2026-12-01. new 2026-11-30. |
+| Bill McCallum — Mathematical Musings | mathematicalmusings.substack.com | 3 | Lead writer of the Common Core maths standards, co-founder of Illustrative Mathematics; short pieces on what maths education is for. Featured 2026-12-01 and 2026-12-13. new 2026-11-30. |
 | Dan Meyer — Mathworlds | danmeyer.substack.com | 3 | Maths-education writer who develops curriculum at Amplify (a competitor; he discloses it); hands-on tests of AI and maths practice software. Featured 2026-11-14, 2026-12-03 and 2026-12-11. new 2026-12-02. |
 | Dylan Kane — Five Twelve Thirteen | fivetwelvethirteen.substack.com | 3 | Working maths teacher; practical pieces on curriculum design, sequencing and what evidence says works. Featured 2026-12-05 and 2026-12-11. new 2026-12-04. |
 | Deconstructor of Fun | deconstructoroffun.com | 3 | Games-industry analysis and podcast (Michail Katkoff); operator write-ups on retention, live ops and motivation design from people who built the games. Featured 2026-12-05 and 2026-12-09. new 2026-12-04. |
@@ -104,7 +105,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Luke Wroblewski | lukew.com | 4 | Practitioner writing on AI + product/design, primary source |
 | Shape of AI | shapeof.ai | 4 | UX patterns for AI products (Emily Campbell) |
 | Jakob Nielsen — UX Tigers | uxtigers.com | 3.75 | AI + UX, research-grounded, opinionated. ⭐ 2026-07-04: star on "Intentmaking, Sensemaking" (2026-06-20-5). |
-| The Ambitious Designer | ambitiousdesigner.substack.com | 3 | Pseudonymous solo designer on an engineering team; concrete writing on running a design system through the files AI coding agents read. Featured 2026-11-26 and 2026-12-07. new 2026-11-25. |
+| The Ambitious Designer | ambitiousdesigner.substack.com | 3 | Pseudonymous solo designer on an engineering team; concrete writing on running a design system through the files AI coding agents read. Featured 2026-11-26, 2026-12-07 and 2026-12-13. new 2026-11-25. |
 | Karl Koch | karlkoch.me/writing | 3 | Design engineer at DuckDuckGo; concrete posts on reviewing and shipping AI-built UI, from inside a team letting designers change real code through Claude Code. Featured 2026-12-05. new 2026-12-04. |
 | Mathieu Poli | medium.com/@hellomathieup (publishes on UX Collective) | 3 | Designer running original, measured studies of AI-generated UI (483 screens across six models, dataset on Kaggle). An exception to the UX Collective rule: cite his studies, not the publication at large. Featured 2026-12-09. new 2026-12-08. |
 
