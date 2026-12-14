@@ -45,7 +45,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | httpster | httpster.net | 3 | Web design showcase |
 | Awwwards | awwwards.com | 2.5 | High volume, uneven; only jury favourites |
 | The Brand Identity | the-brandidentity.com | 3 | Free, detailed identity and digital-brand write-ups with studio quotes; a free alternative to Brand New. Featured 2026-11-29, 2026-12-03, 2026-12-05, 2026-12-09 and 2026-12-13. new 2026-12-02. |
-| Pentagram (work) | pentagram.com/work | 3 | The studio's own case studies; primary source for its identity work. Featured 2026-11-29 and 2026-12-03. new 2026-12-02. |
+| Pentagram (work) | pentagram.com/work | 3 | The studio's own case studies; primary source for its identity work. Featured 2026-11-29, 2026-12-03 and 2026-12-15. new 2026-12-02. |
 
 ## Industry news & trends
 | Source | URL | Score | Notes |
@@ -61,6 +61,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Framer Blog | framer.com/blog | 3 | Web design tooling |
 | Education Week | edweek.org | 3 | US K-12 trade paper; Rick Hess's 'Straight Up' opinion blog runs short Q&As with edtech founders. Metered (a few free articles, then sign-in or subscription). Featured 2026-12-13 (Math Academy interview). new 2026-12-12. |
 | The 74 | the74million.org | 3 | US K-12 education news site; reported pieces on AI in schools, district policy and ed-tech. Featured 2026-12-09. new 2026-12-08. |
+| The Hechinger Report | hechingerreport.org | 3 | Nonprofit US education newsroom; Jill Barshay's weekly 'Proof Points' column reports new education research (often NBER papers) with caveats and independent researchers quoted. Free. Featured 2026-12-15. new 2026-12-14. |
 
 ## Voices & takes
 | Source | URL | Score | Notes |
@@ -84,6 +85,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Shreyas Doshi | x.com/shreyas | 3 | Product strategy + craft, sharp threads |
 | Elena Verna — Elena's Growth Scoop | elenaverna.com | 3 | Growth leader; product × growth × AI takes, free newsletter. Feature the concrete product/design pieces, skip the personal-career and rant posts. new 2026-11-19. |
 | Sean Goodwin | seangood.win | 3 | Senior staff product designer at Harvey (ex-Atlassian, Loom, Twitter); short, sharp essays on process and AI-era prototyping; also writes the 'Shipping to Prod' Substack. Featured 2026-11-29. new 2026-11-28. |
+| Kristen Berman — Product Teardowns | kristenberman.substack.com | 3 | Co-founder of Irrational Labs (behavioural science consultancy); weekly short video teardowns plus written posts applying behavioural research to product decisions, pricing and choice design. Free. Featured 2026-12-15. new 2026-12-14. |
 
 ## Gamification & motivation design
 | Source | URL | Score | Notes |
@@ -98,6 +100,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Julie Pottinger | juliepottinger1.substack.com | 3 | Former sixth-grade maths teacher; argues for teaching expression structure and terms instead of PEMDAS, with worked examples. Featured 2026-12-07. new 2026-12-06. |
 | Tom Bennett — Running the Room | bennettt.substack.com | 3 | Founder of researchED, DfE school behaviour adviser from 2015; essays on behaviour, routines and what school rewards signal. Long and digressive, so feature the concrete ones. Featured 2026-12-07. new 2026-12-06. |
 | David Thomas — Things David Thinks | thingsdavidthinks.substack.com | 3 | Former headteacher in England; essays on maths curriculum, catch-up and what top-performing systems (Shanghai, Singapore) do differently. Featured 2026-12-09. new 2026-12-08. |
+| Paul Rowlandson — Pondering Planning in Mathematics | ponderingplanning.wordpress.com | 3 | Former secondary maths teacher (15 years, EdD, Shanghai and Tokyo exchanges); detailed posts on representations, worked-example sequences and variation. The posts don't carry his name; the About page lists his publications. Featured 2026-12-15. new 2026-12-14. |
 
 ## Design × AI
 | Source | URL | Score | Notes |
@@ -108,6 +111,8 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | The Ambitious Designer | ambitiousdesigner.substack.com | 3 | Pseudonymous solo designer on an engineering team; concrete writing on running a design system through the files AI coding agents read. Featured 2026-11-26, 2026-12-07 and 2026-12-13. new 2026-11-25. |
 | Karl Koch | karlkoch.me/writing | 3 | Design engineer at DuckDuckGo; concrete posts on reviewing and shipping AI-built UI, from inside a team letting designers change real code through Claude Code. Featured 2026-12-05. new 2026-12-04. |
 | Mathieu Poli | medium.com/@hellomathieup (publishes on UX Collective) | 3 | Designer running original, measured studies of AI-generated UI (483 screens across six models, dataset on Kaggle). An exception to the UX Collective rule: cite his studies, not the publication at large. Featured 2026-12-09. new 2026-12-08. |
+| UX + AI (Ileana Marcut) | ileanamarcut.substack.com | 3 | Free Substack of hands-on design × AI guides, often co-written with a guest practitioner (e.g. John Ma of Factory on turning repeat review fixes into an agent design skill, with an example repo). Featured 2026-12-15. new 2026-12-14. |
+| George Vanjek | vanjek.co/bits | 3 | Independent product designer; short, well-crafted pages on his real day-to-day AI design process (sketch, Paper + Claude, canvas tweaks, coded prototype). Featured 2026-12-15. new 2026-12-14. |
 
 ## Retired / do not cite
 | Source | Why |

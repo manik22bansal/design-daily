@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-15",
+  "items": [
+    {
+      "id": "2026-12-15-1",
+      "title": "Can Your AI Agent Use Feedback From the Last Design Review?",
+      "url": "https://ileanamarcut.substack.com/p/can-your-ai-agent-use-feedback",
+      "source": "UX + AI (Ileana Marcut, with John Ma)",
+      "lane": "essay",
+      "summary": "Product designer John Ma (Factory, ex-Meta) shows how he turned the fixes he kept repeating on AI-built screens (cards inside cards, oversized icons, borders too faint to see) into named rules the coding agent reads every time, and how any mistake he'd flagged three times became an automatic check. His example files are free on GitHub.",
+      "why": "It's a working answer to 'how do we make AI-built screens meet our standard': each rule gets an id, a reason and a bad and good example, so a review note becomes 'layout-no-card-in-card, one fix' instead of 'feels cluttered', and the agent must show screenshots in light and dark mode at two widths rather than claim a screen looks right. His warning that Meta's mature design system, which the agent could read, still produced nested cards means CueDesign alone won't catch this; you need a layer for what the system misses."
+    },
+    {
+      "id": "2026-12-15-2",
+      "title": "First major US study of AI chatbots for teachers shows test scores increased in the districts that purchased them",
+      "url": "https://hechingerreport.org/proof-points-ai-chatbots-teachers/",
+      "source": "The Hechinger Report (Jill Barshay)",
+      "lane": "news",
+      "summary": "A report on a new National Bureau of Economic Research study, released 14 December, of 350+ US school districts that bought AI tools that help teachers make worksheets, quizzes and lessons: two years later, maths and reading scores were about 0.07 standard deviations higher than in districts that didn't (a small gain), and 0.15 in middle-school maths, which the article compares to cutting class sizes, at about $4 per student.",
+      "why": "It's the first large, independent evidence that AI aimed at the teacher rather than the student lifts maths scores, which matters to a company built on human tutors. The likely mechanism is concrete: 72% of teachers on one platform used it to make easier and harder versions of the same practice. Keep the caveats in view: it isn't a randomised trial, buying districts were wealthier, and a 10-week trial in Turkey found the same kind of tool hurt students of weaker teachers."
+    },
+    {
+      "id": "2026-12-15-3",
+      "title": "Tweaking My Approach to Double-Sided Counters and Negative Numbers",
+      "url": "https://ponderingplanning.wordpress.com/2026/12/04/tweaking-how-i-used-double-sided-counters-to-teach-negative-numbers/",
+      "source": "Pondering Planning in Mathematics (Paul Rowlandson)",
+      "lane": "essay",
+      "summary": "A former secondary maths teacher explains why his old way of teaching negative numbers with two-coloured counters backfired (pupils memorised the counter moves as a recipe and got stuck once the counters were gone), and the lesson that replaced it: asking 'What's in the box?' while changing one counter at a time, so children predict and work out the rules themselves before any symbols appear.",
+      "why": "It's a ready-made spec for a MathGym manipulative: start with the objects, change one thing at a time, ask for a prediction, and bring in the symbols last. His closing question, 'What might this representation help pupils notice?' instead of 'How can it help them get the answer?', is a sharp test for any visual model the team designs."
+    },
+    {
+      "id": "2026-12-15-4",
+      "title": "How to help people make decisions they don't understand: lessons from 23,894 health plan choices",
+      "url": "https://kristenberman.substack.com/p/how-to-help-people-make-decisions",
+      "source": "Kristen Berman (Irrational Labs)",
+      "lane": "essay",
+      "summary": "Behavioural scientist Kristen Berman walks through a study of 23,894 employees choosing from 48 health plans, where more than half picked a plan that was plainly worse (paying $528 more a year to save at most $250), and what helped in follow-up tests: cutting the menu to four plans barely did, but showing 'what you'd pay in a good year and a bad year' cut bad choices from 48% to 18%.",
+      "why": "Choosing a tutoring plan for your child is the same kind of big, unfamiliar purchase, so her three rules translate straight to a plans page or pricing screen: never show a number on its own, say why the cheap option is cheap, and make the most useful sort order the default. It's this week's product-thinking pick."
+    },
+    {
+      "id": "2026-12-15-5",
+      "title": "AI Design process",
+      "url": "https://vanjek.co/bits/design-process",
+      "source": "George Vanjek",
+      "lane": "essay",
+      "summary": "Designer George Vanjek walks through how he actually works now: pen-and-paper sketches first, then having Claude generate a few directions directly on the real screen inside a design tool called Paper, hand-tweaking on the canvas, and only then building a coded prototype fed with the real app's data so it feels like the real thing.",
+      "why": "It's a realistic baseline for how Cuemath's designers could work day to day, not a hype pitch: he still finds hand-tweaking on the canvas faster than prompting for getting the feel right, and his habit of stacking several prototype versions, each with its reasoning written next to it, keeps stakeholder reviews about trade-offs rather than one finished design."
+    },
+    {
+      "id": "2026-12-15-6",
+      "title": "La Jolla Playhouse",
+      "url": "https://www.pentagram.com/work/la-jolla-playhouse",
+      "source": "Pentagram (Giorgia Lupi)",
+      "lane": "inspiration",
+      "summary": "Pentagram's new identity for La Jolla Playhouse, a San Diego theatre that sends shows to Broadway: one constant typeface (Blaze Type's Area) as the 'house voice', a menu of recommended typeface pairings so each show gets its own 'show voice', one gritty black-and-white photo treatment, and colours named after local flowers and coastline.",
+      "why": "It's a clean model for a master brand that has to flex: a fixed house voice plus pre-approved show voices is how MathGym, campaigns and seasonal events could each look different without reinventing Cuemath's type every time. The menu of pairings is a design-system move, giving an in-house team range without letting it drift."
+    }
+  ]
+}
