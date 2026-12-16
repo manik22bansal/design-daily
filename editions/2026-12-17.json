@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "id": "2026-12-17-1",
+      "title": "7 Lessons Sesame Street Taught Me About Building Apps for Children",
+      "url": "https://blog.khanacademy.org/sesame-street-lessons-kids-apps/",
+      "source": "Khan Academy Blog (Caroline Hu Flexer)",
+      "lane": "essay",
+      "summary": "The co-founder of Khan Academy Kids (and before that Duck Duck Moose), who has spent 18 years making learning apps for children aged 2 to 8, walks through seven lessons she took from how Sesame Street was made, from testing which kind of on-screen narrator preschoolers learn from to checking in a controlled trial whether children actually learned.",
+      "why": "It's the closest peer to Cuemath writing about decisions your kids' product makes every day: her team tested animal, animated-human and live-action narrators and found preschoolers paid more attention to, and remembered more from, the animated characters; and when a child taps a wrong answer, their narrator Kodi doesn't reveal the right one but says so gently and offers another try, a concrete pattern to hold Cuemath's own wrong-answer moments against. The trial she cites (13 minutes a day at home for 10 weeks moved pre-literacy scores from the 34th to the 47th percentile) is a useful benchmark for how little daily practice can show a measurable gain."
+    },
+    {
+      "id": "2026-12-17-2",
+      "title": "Turning back the clock on screens in school",
+      "url": "https://hechingerreport.org/turning-back-the-clock-on-screens-in-school/",
+      "source": "The Hechinger Report (Jackie Mader)",
+      "lane": "news",
+      "summary": "A reported story about a Pennsylvania school district of about 5,400 students that in May took Chromebooks out of kindergarten to second grade, dropped its computer-based reading and maths programs and went back to pencil and paper, set against a wider pullback on classroom screens in Los Angeles, Sweden and Norway.",
+      "why": "Cuemath asks parents for screen time, and this is the backlash arriving as policy: lawmakers in at least 16 US states have introduced bills to limit ed tech, and the piece's one defence, from Amplify's chief product officer, is that screens should be judged by what children actually do on them, which is the case Cuemath's product has to make visible to parents."
+    },
+    {
+      "id": "2026-12-17-3",
+      "title": "Feedback: Closing the Loop from 0.1 Seconds to Always-On",
+      "url": "https://www.uxtigers.com/post/feedback",
+      "source": "Jakob Nielsen — UX Tigers",
+      "lane": "essay",
+      "summary": "A long (35-minute), research-backed guide from the usability pioneer on how software should answer every user action: acknowledge it within a tenth of a second, show progress once it takes more than a second, then report the outcome, judged on five qualities (fast, focal, fitting, faithful, final), with a closing section on how AI tools must answer differently because their work happens out of sight.",
+      "why": "A maths practice app is mostly feedback moments (answer checked, hint shown, progress saved), and his five qualities work as a ready audit for each one, including 'fitting': a routine save can murmur while a failure should shout. His rule for chat-style AI, that it should first read back what it took the request to mean, applies directly to a student typing a half-formed question to an AI tutor."
+    },
+    {
+      "id": "2026-12-17-4",
+      "title": "Designer plus AI, a design engineer it maketh not",
+      "url": "https://karlkoch.me/writing/designer-plus-ai",
+      "source": "Karl Koch (DuckDuckGo)",
+      "lane": "essay",
+      "summary": "A design engineer at DuckDuckGo argues that a designer who ships AI-written code isn't yet a design engineer, because the job is what happens the week after: his example is a designer who uses an agent to ship a bulk-archive button, then a user selects 10 messages and only 6 get archived.",
+      "why": "He cites a survey of 900+ designers in which half had already shipped AI-generated code to production, so for a design lead the live question is the one he answers: who traces that failure, retries the four that broke and adds a test. His advice (give a designer a small change, then keep them on it the next time it needs changing) is a usable way to grow that ownership on the Cuemath design team rather than just handing out agent access."
+    },
+    {
+      "id": "2026-12-17-5",
+      "title": "Expanding choice, control and transparency over Generative AI across Creative Cloud",
+      "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+      "source": "Adobe Blog",
+      "lane": "news",
+      "summary": "Adobe's announcement that, as of 16 December, one setting in Photoshop and Lightroom switches off every generative AI feature (Generative Fill, Generative Expand, Generative Remove), with Illustrator and InDesign following in January and per-feature and company-admin controls promised later.",
+      "why": "The biggest creative-software company is conceding that AI features need an off switch, and its specific calls are a reference if Cuemath ever lets parents or teachers turn AI help off: AI stays on by default, switched-off tools stay visible but greyed out in Photoshop so people can still see which ones use AI, and Adobe admits in the post that this 'addresses only part of what you've asked for'."
+    },
+    {
+      "id": "2026-12-17-6",
+      "title": "Selected design of future euro banknotes",
+      "url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html",
+      "source": "European Central Bank (Atelier Goppel-Toperngpong)",
+      "lane": "inspiration",
+      "summary": "The European Central Bank's page for the chosen design of the next euro banknotes, the first major redesign since the notes launched in 2002: German studio Atelier Goppel-Toperngpong's 'Rivers and birds' series, where you can flip each note from €5 to €200 to see a European bird in its habitat on the front and an EU building on the back.",
+      "why": "Six notes have to read as one family yet be told apart at a glance, the same problem as a belt or level ladder: the grid, big numeral and type stay fixed while colour, bird and landscape change, and the water travels from mountains on the €5 to open sea on the €200, a progression story built into the series itself. The design was picked after a jury and two public surveys with around 10 million responses, an unusually public way to choose a system."
+    }
+  ]
+}

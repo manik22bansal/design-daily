@@ -61,7 +61,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Framer Blog | framer.com/blog | 3 | Web design tooling |
 | Education Week | edweek.org | 3 | US K-12 trade paper; Rick Hess's 'Straight Up' opinion blog runs short Q&As with edtech founders. Metered (a few free articles, then sign-in or subscription). Featured 2026-12-13 (Math Academy interview). new 2026-12-12. |
 | The 74 | the74million.org | 3 | US K-12 education news site; reported pieces on AI in schools, district policy and ed-tech. Featured 2026-12-09. new 2026-12-08. |
-| The Hechinger Report | hechingerreport.org | 3 | Nonprofit US education newsroom; Jill Barshay's weekly 'Proof Points' column reports new education research (often NBER papers) with caveats and independent researchers quoted. Free. Featured 2026-12-15. new 2026-12-14. |
+| The Hechinger Report | hechingerreport.org | 3 | Nonprofit US education newsroom; Jill Barshay's weekly 'Proof Points' column reports new education research (often NBER papers) with caveats and independent researchers quoted. Free. Featured 2026-12-15 and 2026-12-17 (Jackie Mader's reported piece on districts pulling screens). new 2026-12-14. |
 
 ## Voices & takes
 | Source | URL | Score | Notes |
@@ -91,7 +91,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Source | URL | Score | Notes |
 |---|---|---|---|
 | Yu-kai Chou | yukaichou.com | 3 | Creator of the Octalysis gamification framework; writes on motivation design, AI × engagement. new 2026-09-16. |
-| Khan Academy Blog | blog.khanacademy.org | 3 | Primary source from the closest K-12 math-practice peer: motivation design (Missions, Gems, class goals), Khanmigo AI-tutor behaviour. Skip the curriculum/course announcements. new 2026-11-09. |
+| Khan Academy Blog | blog.khanacademy.org | 3 | Primary source from the closest K-12 math-practice peer: motivation design (Missions, Gems, class goals), Khanmigo AI-tutor behaviour. Skip the curriculum/course announcements. 2026-12-17: featured Caroline Hu Flexer (Khan Academy Kids co-founder) on Sesame Street lessons for kids' apps. new 2026-11-09. |
 | EdWorkingPapers (Annenberg, Brown) | edworkingpapers.com | 3 | Working papers in education research; randomised trials and meta-analyses on math practice apps and AI tutoring. Unreviewed, so state that in the why. Featured 2026-11-23 and 2026-11-26. new 2026-11-25. |
 | Bill McCallum — Mathematical Musings | mathematicalmusings.substack.com | 3 | Lead writer of the Common Core maths standards, co-founder of Illustrative Mathematics; short pieces on what maths education is for. Featured 2026-12-01 and 2026-12-13. new 2026-11-30. |
 | Dan Meyer — Mathworlds | danmeyer.substack.com | 3 | Maths-education writer who develops curriculum at Amplify (a competitor; he discloses it); hands-on tests of AI and maths practice software. Featured 2026-11-14, 2026-12-03 and 2026-12-11. new 2026-12-02. |
@@ -109,7 +109,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Shape of AI | shapeof.ai | 4 | UX patterns for AI products (Emily Campbell) |
 | Jakob Nielsen — UX Tigers | uxtigers.com | 3.75 | AI + UX, research-grounded, opinionated. ⭐ 2026-07-04: star on "Intentmaking, Sensemaking" (2026-06-20-5). |
 | The Ambitious Designer | ambitiousdesigner.substack.com | 3 | Pseudonymous solo designer on an engineering team; concrete writing on running a design system through the files AI coding agents read. Featured 2026-11-26, 2026-12-07 and 2026-12-13. new 2026-11-25. |
-| Karl Koch | karlkoch.me/writing | 3 | Design engineer at DuckDuckGo; concrete posts on reviewing and shipping AI-built UI, from inside a team letting designers change real code through Claude Code. Featured 2026-12-05. new 2026-12-04. |
+| Karl Koch | karlkoch.me/writing | 3 | Design engineer at DuckDuckGo; concrete posts on reviewing and shipping AI-built UI, from inside a team letting designers change real code through Claude Code. Featured 2026-12-05 and 2026-12-17. new 2026-12-04. |
 | Mathieu Poli | medium.com/@hellomathieup (publishes on UX Collective) | 3 | Designer running original, measured studies of AI-generated UI (483 screens across six models, dataset on Kaggle). An exception to the UX Collective rule: cite his studies, not the publication at large. Featured 2026-12-09. new 2026-12-08. |
 | UX + AI (Ileana Marcut) | ileanamarcut.substack.com | 3 | Free Substack of hands-on design × AI guides, often co-written with a guest practitioner (e.g. John Ma of Factory on turning repeat review fixes into an agent design skill, with an example repo). Featured 2026-12-15. new 2026-12-14. |
 | George Vanjek | vanjek.co/bits | 3 | Independent product designer; short, well-crafted pages on his real day-to-day AI design process (sketch, Paper + Claude, canvas tweaks, coded prototype). Featured 2026-12-15. new 2026-12-14. |
