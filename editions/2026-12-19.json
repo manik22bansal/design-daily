@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-19",
+  "items": [
+    {
+      "id": "2026-12-19-1",
+      "title": "I taught Claude to map my way, time will tell if I regret it",
+      "url": "https://jpattonassociates.com/story-mapping-claude-plugin/",
+      "source": "Jeff Patton (J Patton & Associates)",
+      "lane": "essay",
+      "summary": "Jeff Patton, author of the product-management book User Story Mapping, explains why he turned his method into a free Claude plugin of 16 skills that walks you through the problem, the users, how you'll measure success, the risks and the release plan before it draws the map itself (a wall-style layout of everything a user does, step by step), asking how confident you are along the way.",
+      "why": "It's a concrete model for putting a design method into an AI tool without losing the thinking: Patton's worry is that an AI which turns a long requirements doc into a tidy map skips the shared understanding the map exists to build ('shared documents aren't shared understanding'), so he made his plugin slower on purpose, keeping count of how many assumptions you and Claude have each made. That's the trade-off to settle before Cuemath's design team packages its own process into Claude skills, and his appendix rates ten rival story-mapping skills if you'd rather start from one."
+    },
+    {
+      "id": "2026-12-19-2",
+      "title": "Google to Pay $1 Billion, Let Parents and Schools Turn Off AI in Search",
+      "url": "https://www.the74million.org/article/google-to-pay-1-billion-let-parents-and-schools-turn-off-ai-in-search/",
+      "source": "The 74 (Greg Toppo)",
+      "lane": "news",
+      "summary": "Google will pay a record $1 billion to settle US Federal Trade Commission charges that it switched on AI search features for children by default without clearly telling parents, and will let school administrators and parents pick a version of Search without AI Overviews, AI Mode or Lens; the order also requires an AI-chatbot-free version of Search for under-13s.",
+      "why": "This closes the story from the 9 December edition (districts hunting for ways to escape Google's AI search) with a clear rule from the regulator: parents, not tech companies, decide when children use AI, and turning it on by default for kids without telling parents is now a billion-dollar mistake. Any AI tutor or hint feature Cuemath ships to under-13s should be opt-in, with parent controls that are easy to find, from day one."
+    },
+    {
+      "id": "2026-12-19-3",
+      "title": "The Agent That Cried Wolf",
+      "url": "https://ambitiousdesigner.substack.com/p/when-should-ai-agent-ask-permission",
+      "source": "The Ambitious Designer (Substack)",
+      "lane": "essay",
+      "summary": "An essay that borrows signal detection theory (the 1950s maths for telling a real signal from noise, first used on radar) to work out when an AI agent should stop and ask a person for permission, starting from an April 2026 case where a coding agent deleted a startup's live database in nine seconds without asking.",
+      "why": "Written by a designer who, like you, works in code repos without an engineering background, it ends with a few lines you can paste into a CLAUDE.md file so Claude puts each decision in terms you can weigh (what it's deciding, what each option costs, what happens if you say no). Its core point, that asking less only swaps interruptions for mistakes (Anthropic found people approved 93% of Claude Code's permission prompts), is the same question Cuemath's practice app faces when deciding whether to interrupt a child with a hint or a check."
+    },
+    {
+      "id": "2026-12-19-4",
+      "title": "Perfect Attendance Incentives Bring Chronic Absenteeism Down in Detroit",
+      "url": "https://www.the74million.org/article/perfect-attendance-incentives-bring-chronic-absenteeism-down-in-detroit/",
+      "source": "The 74 (Martin Slagter)",
+      "lane": "news",
+      "summary": "Detroit's public school district pays high-school students a $100 gift card for each week of perfect attendance across a 10-week winter stretch, and the share of students missing 10% or more of school days fell from 70% to 60% over two years, at a cost of $13 million.",
+      "why": "It's a district-scale test of the reward-timing question behind belts and XP: after Detroit switched from paying for each two-week window to paying every week, cardholders rose from 7,445 to 12,559 and the reward reached ordinary neighbourhood high schools rather than mainly selective ones, which the superintendent credits to 'more immediate gratification'. It's honest about the limits too: research on attendance rewards is mixed, short campaigns beat year-long ones, and one student says money 'shouldn't be the only thing that motivates kids'."
+    },
+    {
+      "id": "2026-12-19-5",
+      "title": "Made Identity brings the bend of the Rhine into Basel's beautiful new city brand",
+      "url": "https://www.creativeboom.com/news/made-identity-brings-the-bend-of-the-rhine-into-basels-new-city-brand/",
+      "source": "Creative Boom (Made Identity)",
+      "lane": "inspiration",
+      "summary": "Zurich agency Made Identity has replaced Basel's tangle of separate logos (the tourist office, city-government initiatives and more) with one brand for the Swiss city, whose wordmark bends its 'B' to follow the curve the Rhine makes through town, set in Basler Sans, a version of type foundry Optimo's Basel Grotesk extended for the city.",
+      "why": "It's a clean answer to many sub-brands speaking in different voices, which Cuemath juggles across tutoring, the practice app and parent-facing products: a strict grid on a black-and-white base, three named colours taken from the city's sandstone, trams and river, one brand curve reused as a graphic device, and a typeface extended from an existing family rather than drawn from scratch."
+    },
+    {
+      "id": "2026-12-19-6",
+      "title": "Simon Fraser University signage",
+      "url": "https://fontsinuse.com/uses/82244/simon-fraser-university-signage",
+      "source": "Fonts In Use (Typotheque)",
+      "lane": "inspiration",
+      "summary": "Signs on Simon Fraser University's Burnaby campus in Canada giving the campus and four Indigenous spaces their names in two First Nations languages, set in a custom version of the typeface November Condensed that the foundry Typotheque (which posted this entry) made so the many marks above and below the letters stack cleanly.",
+      "why": "It's a small, precise study of a problem Cuemath's type shares: one letter can carry several marks at once, and a comma above has to read clearly differently from an acute accent, much like maths notation, where a bar, hat, prime or exponent sits on a character and a misread mark changes the answer."
+    }
+  ]
+}

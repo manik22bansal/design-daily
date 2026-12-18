@@ -37,7 +37,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Godly | godly.website | 4 | Top-tier web design |
 | siteInspire | siteinspire.com | 4 | Curated web design |
 | Minimal Gallery | minimal.gallery | 4 | Restraint done well |
-| Fonts In Use | fontsinuse.com | 4 | Typography in the wild |
+| Fonts In Use | fontsinuse.com | 4 | Typography in the wild. Foundries sometimes post entries for their own custom work (e.g. Typotheque's SFU signage, featured 2026-12-19); say so in the summary. |
 | Typewolf | typewolf.com | 4 | Type trends + site of the day |
 | Brand New | underconsideration.com/brandnew | 3.5 | Identity reviews (also news). ⚠ Full reviews are member-paywalled — only the logo images are free. Cite only when the free portion genuinely stands alone (rare). |
 | Cosmos | cosmos.so | 3 | Visual research boards |
@@ -53,14 +53,14 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Dense Discovery | densediscovery.com | 4 | Weekly; consistently thoughtful |
 | Design Spells | designspells.com | 4 | Delightful software details |
 | It's Nice That | itsnicethat.com | 3 | Broad creative industry |
-| Creative Boom | creativeboom.com | 3 | UK creative industry news; independent editorial coverage of major design/brand decisions. new 2026-08-22. |
+| Creative Boom | creativeboom.com | 3 | UK creative industry news; independent editorial coverage of major design/brand decisions. Featured 2026-12-11 and 2026-12-19 (Basel city brand). new 2026-08-22. |
 | Fast Company Design | fastcompany.com/co-design | 3 | Mainstream design business coverage |
 | The Verge | theverge.com | 3 | Product/design-adjacent tech news |
 | Dezeen | dezeen.com | 3 | Architecture/industrial; taste-broadening |
 | Core77 | core77.com | 3 | Industrial design |
 | Framer Blog | framer.com/blog | 3 | Web design tooling |
 | Education Week | edweek.org | 3 | US K-12 trade paper; Rick Hess's 'Straight Up' opinion blog runs short Q&As with edtech founders. Metered (a few free articles, then sign-in or subscription). Featured 2026-12-13 (Math Academy interview). new 2026-12-12. |
-| The 74 | the74million.org | 3 | US K-12 education news site; reported pieces on AI in schools, district policy and ed-tech. Featured 2026-12-09. new 2026-12-08. |
+| The 74 | the74million.org | 3 | US K-12 education news site; reported pieces on AI in schools, district policy and ed-tech. Featured 2026-12-09 and 2026-12-19 (two pieces: Google's FTC settlement, Detroit attendance rewards). new 2026-12-08. |
 | The Hechinger Report | hechingerreport.org | 3 | Nonprofit US education newsroom; Jill Barshay's weekly 'Proof Points' column reports new education research (often NBER papers) with caveats and independent researchers quoted. Free. Featured 2026-12-15 and 2026-12-17 (Jackie Mader's reported piece on districts pulling screens). new 2026-12-14. |
 
 ## Voices & takes
@@ -86,6 +86,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Elena Verna — Elena's Growth Scoop | elenaverna.com | 3 | Growth leader; product × growth × AI takes, free newsletter. Feature the concrete product/design pieces, skip the personal-career and rant posts. new 2026-11-19. |
 | Sean Goodwin | seangood.win | 3 | Senior staff product designer at Harvey (ex-Atlassian, Loom, Twitter); short, sharp essays on process and AI-era prototyping; also writes the 'Shipping to Prod' Substack. Featured 2026-11-29. new 2026-11-28. |
 | Kristen Berman — Product Teardowns | kristenberman.substack.com | 3 | Co-founder of Irrational Labs (behavioural science consultancy); weekly short video teardowns plus written posts applying behavioural research to product decisions, pricing and choice design. Free. Featured 2026-12-15. new 2026-12-14. |
+| Jeff Patton (J Patton & Associates) | jpattonassociates.com | 3 | Author of User Story Mapping; occasional articles on product thinking, now including how he built his method into a Claude plugin. Feature his own articles over Lenny's episode pages (written takeaways there are paid). Featured 2026-12-19. new 2026-12-18. |
 
 ## Gamification & motivation design
 | Source | URL | Score | Notes |
@@ -108,7 +109,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Luke Wroblewski | lukew.com | 4 | Practitioner writing on AI + product/design, primary source |
 | Shape of AI | shapeof.ai | 4 | UX patterns for AI products (Emily Campbell) |
 | Jakob Nielsen — UX Tigers | uxtigers.com | 3.75 | AI + UX, research-grounded, opinionated. ⭐ 2026-07-04: star on "Intentmaking, Sensemaking" (2026-06-20-5). |
-| The Ambitious Designer | ambitiousdesigner.substack.com | 3 | Pseudonymous solo designer on an engineering team; concrete writing on running a design system through the files AI coding agents read. Featured 2026-11-26, 2026-12-07 and 2026-12-13. new 2026-11-25. |
+| The Ambitious Designer | ambitiousdesigner.substack.com | 3 | Pseudonymous solo designer on an engineering team; concrete writing on running a design system through the files AI coding agents read. Featured 2026-11-26, 2026-12-07, 2026-12-13 and 2026-12-19. new 2026-11-25. |
 | Karl Koch | karlkoch.me/writing | 3 | Design engineer at DuckDuckGo; concrete posts on reviewing and shipping AI-built UI, from inside a team letting designers change real code through Claude Code. Featured 2026-12-05 and 2026-12-17. new 2026-12-04. |
 | Mathieu Poli | medium.com/@hellomathieup (publishes on UX Collective) | 3 | Designer running original, measured studies of AI-generated UI (483 screens across six models, dataset on Kaggle). An exception to the UX Collective rule: cite his studies, not the publication at large. Featured 2026-12-09. new 2026-12-08. |
 | UX + AI (Ileana Marcut) | ileanamarcut.substack.com | 3 | Free Substack of hands-on design × AI guides, often co-written with a guest practitioner (e.g. John Ma of Factory on turning repeat review fixes into an agent design skill, with an example repo). Featured 2026-12-15. new 2026-12-14. |
