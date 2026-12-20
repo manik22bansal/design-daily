@@ -16,6 +16,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Mark Otto (Pierre Computer Company) | pierre.computer/writing | 3 | Co-creator of Bootstrap; long, image-heavy craft posts on icon and design-system plumbing (Figma → code pipelines, AI-built plugins). Featured 2026-11-29. new 2026-11-28. |
 | Ahmad Shadeed | ishadeed.com | 3 | Design engineer; long interactive CSS and web-design essays with live demos. Featured 2026-12-03 ("The web is losing its personality"). new 2026-12-02. |
 | Josh W. Comeau | joshwcomeau.com | 3 | Front-end developer and teacher; long interactive CSS tutorials with live editable demos, often on playful UI. The 2026-12-07 pick ends with a course plug. Featured 2026-12-07. new 2026-12-06. |
+| Chris Coyier (Frontend Masters blog) | blog.master.dev | 3 | Started CSS-Tricks, co-founded CodePen; practical CSS craft posts with copy-paste values (the blog moved from frontendmasters.com to blog.master.dev). Site promotes Master.dev courses around the articles. Featured 2026-12-21. new 2026-12-20. |
 | Paul Jun — Kimchi & Gabagool | pauljun.substack.com | 3 | Leads brand at Ramp; writes on running a brand team with AI agents ("Brand as Software" series). Featured 2026-12-03. new 2026-12-02. |
 | Craig Mod | craigmod.com | 4 | Long-form craft + attention |
 | Linear Blog | linear.app/blog | 4 | Product craft from the most design-led startup |
@@ -44,8 +45,8 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Savee | savee.com | 3 | Visual reference |
 | httpster | httpster.net | 3 | Web design showcase |
 | Awwwards | awwwards.com | 2.5 | High volume, uneven; only jury favourites |
-| The Brand Identity | the-brandidentity.com | 3 | Free, detailed identity and digital-brand write-ups with studio quotes; a free alternative to Brand New. Featured 2026-11-29, 2026-12-03, 2026-12-05, 2026-12-09 and 2026-12-13. new 2026-12-02. |
-| Pentagram (work) | pentagram.com/work | 3 | The studio's own case studies; primary source for its identity work. Featured 2026-11-29, 2026-12-03 and 2026-12-15. new 2026-12-02. |
+| The Brand Identity | the-brandidentity.com | 3 | Free, detailed identity and digital-brand write-ups with studio quotes; a free alternative to Brand New. Featured 2026-11-29, 2026-12-03, 2026-12-05, 2026-12-09, 2026-12-13 and 2026-12-21 (AREA 17's Spellbook). new 2026-12-02. |
+| Pentagram (work) | pentagram.com/work | 3 | The studio's own case studies; primary source for its identity work. Featured 2026-11-29, 2026-12-03, 2026-12-15 and 2026-12-21 (H.E.R.E. Journal). new 2026-12-02. |
 
 ## Industry news & trends
 | Source | URL | Score | Notes |
@@ -75,6 +76,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Tobias van Schneider | vanschneider.com | 3 | Studio perspective |
 | Andy Allen | notboring.software | 3 | Software with personality |
 | Amy Hupe | amyhupe.co.uk | 3 | Design systems practice, content + inclusion |
+| Kaye Mao — Spectra | spectra.substack.com | 3 | Enterprise product designer (clinical-records tools, chip-engineering software); first-hand essays on craft in high-stakes tools, including when to ship grounded content over AI generation. Free. Featured 2026-12-21. new 2026-12-20. |
 
 ## Product thinking
 | Source | URL | Score | Notes |
@@ -114,6 +116,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Mathieu Poli | medium.com/@hellomathieup (publishes on UX Collective) | 3 | Designer running original, measured studies of AI-generated UI (483 screens across six models, dataset on Kaggle). An exception to the UX Collective rule: cite his studies, not the publication at large. Featured 2026-12-09. new 2026-12-08. |
 | UX + AI (Ileana Marcut) | ileanamarcut.substack.com | 3 | Free Substack of hands-on design × AI guides, often co-written with a guest practitioner (e.g. John Ma of Factory on turning repeat review fixes into an agent design skill, with an example repo). Featured 2026-12-15. new 2026-12-14. |
 | George Vanjek | vanjek.co/bits | 3 | Independent product designer; short, well-crafted pages on his real day-to-day AI design process (sketch, Paper + Claude, canvas tweaks, coded prototype). Featured 2026-12-15. new 2026-12-14. |
+| Aaron Sagray | sagray.com | 3 | Leads design at Mural; long first-hand pieces on running a design org through an AI rebuild (review gates, levelling, hiring bar, design system behind an MCP server). Free. Featured 2026-12-21. new 2026-12-20. |
 
 ## Retired / do not cite
 | Source | Why |

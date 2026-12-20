@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-21",
+  "items": [
+    {
+      "id": "2026-12-21-1",
+      "title": "Guidelines on the Responsible, Safe and Age-Appropriate Use of Social Media and Gaming Platforms by Children (draft for public consultation)",
+      "url": "https://ncpcr.gov.in/public/viewPdf/17975890186b25081ac891f_draft-guidelines-social-media-gaming.pdf",
+      "source": "NCPCR (India's National Commission for Protection of Child Rights)",
+      "lane": "news",
+      "summary": "India's national child-rights commission published a 33-page draft rulebook on 18 December saying apps used by under-18s in India must ship with protective settings switched on: for every child account, 'daily login rewards and reward streaks, penalties for taking breaks, energy or waiting timers' and countdown offers are off; AI chatbots are off for 13- to 15-year-olds; and notifications go quiet from 10pm to 7am and during school hours.",
+      "why": "It explicitly names 'education services' and 'AI services' as covered, and applies to any company serving children in India wherever it's based, so streaks, daily XP rewards, push nudges and an AI tutor for younger teens are all in scope for Cuemath's practice app. These are guidelines rather than law, and the commission wants to finalise them in January, but they're the clearest signal yet of where Indian regulators want kids' engagement design to go; the age table in Section 2 and clause 3.6(5) are the parts to read."
+    },
+    {
+      "id": "2026-12-21-2",
+      "title": "Is it \"the student\" or \"the misconception\"? Scaling feedback with large language models and examining when it helps",
+      "url": "https://arxiv.org/abs/2612.21169",
+      "source": "arXiv preprint (Worden, Heffernan et al., Worcester Polytechnic Institute)",
+      "lane": "essay",
+      "summary": "Researchers ran two randomised trials with 21,692 US seventh-graders on ASSISTments, a maths homework platform, comparing short AI-written hints (three sentences at most, for 3,861 common wrong answers, designed with two former teachers) against plain right/wrong feedback and against hints teachers had already written.",
+      "why": "Three findings to design MathGym's wrong-answer moments around: the hints helped children who'd been getting everything wrong (fixing the next attempt 55.6% vs 52.1% of the time) but not children who'd been getting everything right; AI hints did no better than teacher-written ones; and the benefit depended on the kind of mistake, so the authors propose a nudge to recheck for a careless slip, a targeted hint for a half-right answer, and a worked example when a building block is missing. Every hint was written and stored in advance, so no live chatbot ever talked to a child; it's an unreviewed preprint and the gains are modest."
+    },
+    {
+      "id": "2026-12-21-3",
+      "title": "The invisible kind of craft",
+      "url": "https://spectra.substack.com/p/the-invisible-kind-of-craft",
+      "source": "Spectra (Kaye Mao)",
+      "lane": "voices",
+      "summary": "A product designer who builds software for doctors and chip engineers argues that craft in serious tools is often what you hold back: her team shelved an AI model that summarised patients' problems because it was right only 70 to 80% of the time, and instead showed exact text from the doctor's own note with a link to the source, which was over 95% accurate.",
+      "why": "A maths explanation that's wrong one time in five does the same damage to a child's trust as a wrong summary does to a doctor's, so her move (show grounded, checkable content and link to where it came from, even when it's the less impressive technology) is a direct test for how Cuemath's AI tutor explains solutions. Published Friday, it's also a product call any team will recognise: setting aside months of model work because the number wasn't good enough."
+    },
+    {
+      "id": "2026-12-21-4",
+      "title": "Same Profession, Different Job: How 2026 Rewrote Design Leadership",
+      "url": "https://sagray.com/articles/same-profession-different-job-how-2026-rewrote-design-leadership",
+      "source": "Aaron Sagray (Mural)",
+      "lane": "essay",
+      "summary": "The designer who leads design at Mural, a whiteboard software company, looks back on a year of rebuilding his team for AI: three review gates (problem alignment before design starts, a prototype-led critique midway, a craft check before engineering builds), a levelling framework rewritten to name AI skills at every level, AI fluency as a hard bar for senior hires (only about a third of candidates cleared it), and the design system opened to AI agents through an MCP server (a standard connector that lets AI tools read it).",
+      "why": "It's a design lead's operating manual for the year, covering the levers you run at Cuemath (critique rituals, levelling, the hiring bar, CueDesign as something agents read), and one tactic worth stealing outright: aligning executives on strategy through ten to twelve coded prototype iterations, because with a prototype 'everyone clicks the same thing, and disagreement becomes specific.'"
+    },
+    {
+      "id": "2026-12-21-5",
+      "title": "Overshooting 1.0 in linear() for Fun and Profit",
+      "url": "https://blog.master.dev/overshooting-linear/",
+      "source": "Frontend Masters blog (Chris Coyier)",
+      "lane": "essay",
+      "summary": "Chris Coyier, who started CSS-Tricks and co-founded CodePen, shows how one CSS setting that describes an animation's motion curve can push an element past its target and let it settle back, so it feels springy, starting from a tiny animated icon in GitLab's design system and ending with copy-paste values for toggles, menus, badge pops and toasts.",
+      "why": "His 'badge pop' curve is the feel a belt or XP badge needs at the moment a child earns it, it works in every major browser today without an animation library, and the GitLab example shows springy motion living inside a design system rather than being hand-tuned screen by screen, which is how CueDesign could own it. His caveats (overshoot needs room or it gets clipped, and reduced-motion settings must be respected) belong in the spec."
+    },
+    {
+      "id": "2026-12-21-6",
+      "title": "AREA 17 draws on the history of contracts for Spellbook's identity",
+      "url": "https://the-brandidentity.com/project/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity",
+      "source": "The Brand Identity (AREA 17)",
+      "lane": "inspiration",
+      "summary": "Design studio AREA 17 rebranded Spellbook, an AI tool that drafts and reviews contracts for lawyers, with two custom typefaces (a plain workhorse sans and a rounded medieval-style blackletter made with Sharp Type) and a logo of two diamonds that also animates inside the product to show what the AI is doing.",
+      "why": "Cuemath's AI tutor needs a way to show 'thinking', 'checking your work' and 'comparing' that isn't a generic spinner, and this is a shipped example of the brand mark itself becoming that set of states: the two diamonds meet to show a comparison and pass rapidly through the centre during automated review."
+    },
+    {
+      "id": "2026-12-21-7",
+      "title": "H.E.R.E. Journal",
+      "url": "https://www.pentagram.com/work/here-journal",
+      "source": "Pentagram (Matt Willey)",
+      "lane": "inspiration",
+      "summary": "Pentagram partner Matt Willey and team designed the identity and pages of a twice-yearly print magazine about New York's Hudson Valley, with a custom typeface drawn from local signs (diner menus, campsite markers), full stops styled like a 'You Are Here' map dot, cloth-tape bindings, and a running set of picture-chart infographics by Francesco Muzzi in the style of Isotype.",
+      "why": "Isotype was invented in 1920s Vienna to make statistics readable to the general public with rows of repeated pictograms, and Muzzi's system shows that idea turned into a consistent, branded way to show quantities issue after issue, a strong reference for how Cuemath draws counts and comparisons for kids. Willey's type-led editorial design is also the bar for Cuemath's own editorial typography."
+    }
+  ]
+}
