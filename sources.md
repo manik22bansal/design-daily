@@ -12,9 +12,9 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Frank Chimero | frankchimero.com | 4 | Design thinking, infrequent but always worth it |
 | Julie Zhuo — The Looking Glass | lg.substack.com | 4 | Design leadership |
 | Robin Rendle | robinrendle.com | 4 | Typography, the web, essays |
-| Matt Ström-Awn | mattstromawn.com | 3 | Product designer (Stripe Dashboard, Copilot Money) who codes; practical essays on design process in the AI era. Featured 2026-11-14 and 2026-12-01. new 2026-11-30. |
+| Matt Ström-Awn | mattstromawn.com | 3 | Product designer (Stripe Dashboard, Copilot Money) who codes; practical essays on design process in the AI era. Featured 2026-11-14, 2026-12-01 and 2026-12-23 ("AI can't see (yet)", a long, well-sourced essay). new 2026-11-30. |
 | Mark Otto (Pierre Computer Company) | pierre.computer/writing | 3 | Co-creator of Bootstrap; long, image-heavy craft posts on icon and design-system plumbing (Figma → code pipelines, AI-built plugins). Featured 2026-11-29. new 2026-11-28. |
-| Ahmad Shadeed | ishadeed.com | 3 | Design engineer; long interactive CSS and web-design essays with live demos. Featured 2026-12-03 ("The web is losing its personality"). new 2026-12-02. |
+| Ahmad Shadeed | ishadeed.com | 3 | Design engineer; long interactive CSS and web-design essays with live demos. Featured 2026-12-03 ("The web is losing its personality") and 2026-12-23 (navigation for a kids' site). new 2026-12-02. |
 | Josh W. Comeau | joshwcomeau.com | 3 | Front-end developer and teacher; long interactive CSS tutorials with live editable demos, often on playful UI. The 2026-12-07 pick ends with a course plug. Featured 2026-12-07. new 2026-12-06. |
 | Chris Coyier (Frontend Masters blog) | blog.master.dev | 3 | Started CSS-Tricks, co-founded CodePen; practical CSS craft posts with copy-paste values (the blog moved from frontendmasters.com to blog.master.dev). Site promotes Master.dev courses around the articles. Featured 2026-12-21. new 2026-12-20. |
 | Paul Jun — Kimchi & Gabagool | pauljun.substack.com | 3 | Leads brand at Ramp; writes on running a brand team with AI agents ("Brand as Software" series). Featured 2026-12-03. new 2026-12-02. |
@@ -38,7 +38,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Godly | godly.website | 4 | Top-tier web design |
 | siteInspire | siteinspire.com | 4 | Curated web design |
 | Minimal Gallery | minimal.gallery | 4 | Restraint done well |
-| Fonts In Use | fontsinuse.com | 4 | Typography in the wild. Foundries sometimes post entries for their own custom work (e.g. Typotheque's SFU signage, featured 2026-12-19); say so in the summary. |
+| Fonts In Use | fontsinuse.com | 4 | Typography in the wild. Foundries sometimes post entries for their own custom work (e.g. Typotheque's SFU signage, featured 2026-12-19); say so in the summary. Featured 2026-12-23 (Comédie-Française staff pick). |
 | Typewolf | typewolf.com | 4 | Type trends + site of the day |
 | Brand New | underconsideration.com/brandnew | 3.5 | Identity reviews (also news). ⚠ Full reviews are member-paywalled — only the logo images are free. Cite only when the free portion genuinely stands alone (rare). |
 | Cosmos | cosmos.so | 3 | Visual research boards |
@@ -56,7 +56,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | It's Nice That | itsnicethat.com | 3 | Broad creative industry |
 | Creative Boom | creativeboom.com | 3 | UK creative industry news; independent editorial coverage of major design/brand decisions. Featured 2026-12-11 and 2026-12-19 (Basel city brand). new 2026-08-22. |
 | Fast Company Design | fastcompany.com/co-design | 3 | Mainstream design business coverage |
-| The Verge | theverge.com | 3 | Product/design-adjacent tech news |
+| The Verge | theverge.com | 3 | Product/design-adjacent tech news. Featured 2026-12-07 and 2026-12-23 (David Pierce on Arc's shutdown). |
 | Dezeen | dezeen.com | 3 | Architecture/industrial; taste-broadening |
 | Core77 | core77.com | 3 | Industrial design |
 | Framer Blog | framer.com/blog | 3 | Web design tooling |
@@ -108,7 +108,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 ## Design × AI
 | Source | URL | Score | Notes |
 |---|---|---|---|
-| Luke Wroblewski | lukew.com | 4 | Practitioner writing on AI + product/design, primary source |
+| Luke Wroblewski | lukew.com | 4 | Practitioner writing on AI + product/design, primary source. Many recent posts are demos run in an AI app called Intent (ownership unconfirmed); feature the ones with a takeaway beyond the tool. Featured 2026-12-23 ("Learning Through Malleable Software"). |
 | Shape of AI | shapeof.ai | 4 | UX patterns for AI products (Emily Campbell) |
 | Jakob Nielsen — UX Tigers | uxtigers.com | 3.75 | AI + UX, research-grounded, opinionated. ⭐ 2026-07-04: star on "Intentmaking, Sensemaking" (2026-06-20-5). |
 | The Ambitious Designer | ambitiousdesigner.substack.com | 3 | Pseudonymous solo designer on an engineering team; concrete writing on running a design system through the files AI coding agents read. Featured 2026-11-26, 2026-12-07, 2026-12-13 and 2026-12-19. new 2026-11-25. |

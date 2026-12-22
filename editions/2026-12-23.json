@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-23",
+  "items": [
+    {
+      "id": "2026-12-23-1",
+      "title": "AI can’t see (yet)",
+      "url": "https://mattstromawn.com/writing/ai-cant-see/",
+      "source": "Matt Ström-Awn",
+      "lane": "essay",
+      "summary": "A product designer (Stripe Dashboard, Copilot Money) spends a 37-minute illustrated essay, built on brain science and recent AI tests, explaining why today's chat AIs can describe a picture well without really seeing it, and why that means they still can't judge the parts of design that depend on human eyes, like where your eye lands first or which things look like they belong together.",
+      "why": "One test in it lands right on Cuemath: when researchers rewrote four picture-based problems from Math Kangaroo (an international maths contest for schoolchildren) as plain text, frontier AI models went from 25% to 100% correct, so number lines, shape diagrams and counting pictures are the first place to stress-test an AI tutor; and his split between taste (which AI copies well) and perception (which it can't check) is a practical rule for which design reviews you can hand to AI and which stay with your team."
+    },
+    {
+      "id": "2026-12-23-2",
+      "title": "Streaks to Success? The Effects of Highlighting Streaks on Student Effort and Learning",
+      "url": "https://www.ipr.northwestern.edu/our-work/working-papers/2026/wp-26-05.html",
+      "source": "Northwestern Institute for Policy Research working paper (Aulagnon, Cristia, Cueto & Malamud)",
+      "lane": "essay",
+      "summary": "Economists split 60,000 Peruvian children in grades 4 to 6, all users of a free maths practice app, into four groups for a six-week summer break and sent each a different weekly phone notification: a streak message ('Great job Ana! You've accumulated 3 consecutive weeks of practicing mathematics'), a personal reminder or well-done, a plain 'new exercises are ready' note, or nothing.",
+      "why": "Rare large-scale evidence on streaks for MathGym's age group: personal reminders were better at getting children to open the app at all, streak messages were better at keeping the ones who'd started coming back (9.4 percentage points more of the weeks, against 6.9 for reminders), there was no sign streaks discouraged anyone, and the streak counted weeks rather than days, which is worth bringing to the debate over India's draft child-safety rules (21 Dec edition) that want reward streaks off for child accounts; caveats: the trial ran in 2022, it's an unreviewed working paper, and the 0.13 to 0.17 standard-deviation learning gain rests on the 2.3% of children who took the final test."
+    },
+    {
+      "id": "2026-12-23-3",
+      "title": "The Arc browser is dead. It’s also everywhere",
+      "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+      "source": "The Verge (David Pierce)",
+      "lane": "news",
+      "summary": "The Verge's editor-at-large writes the obituary of Arc, a much-loved, design-led web browser shutting down this week, with its CEO and founding designer explaining why it never grew past about a million weekly users and how its ideas still ended up in Chrome, Safari and Edge.",
+      "why": "It's a clean product lesson for any app that invents its own vocabulary: Arc asked people to learn Spaces, Profiles, Peek, Little Arc and something called Air Traffic Control, and most never did, while its one simple idea (tabs that come back after a restart, like files in a folder) is the part every rival copied, which is a useful test for how many new concepts (belts, XP, levels, streaks) a child or parent has to learn before Cuemath's app clicks."
+    },
+    {
+      "id": "2026-12-23-4",
+      "title": "Designing a navigation in the browser",
+      "url": "https://ishadeed.com/article/navigation-in-the-browser/",
+      "source": "Ahmad Shadeed",
+      "lane": "essay",
+      "summary": "A design engineer designs the menu bar for a kids' website showing off his six-year-old daughter's creations, step by step in live demos you can play with: big round buttons that are easy to tap, randomly coloured buttons that stay readable, and a header that rearranges itself depending on how many links it holds.",
+      "why": "It's kids'-product craft you could write straight into CueDesign rules: the 'make it more childish' pass after his daughter called the first version ugly (80-pixel round tap targets, random colours picked in oklch, a colour format that keeps text contrast steady where the usual hsl breaks it) and a layout that switches style by number of links, plus his point that an AI told to 'make it responsive' reaches for a hamburger menu even when there are only two links."
+    },
+    {
+      "id": "2026-12-23-5",
+      "title": "Learning Through Malleable Software",
+      "url": "https://www.lukew.com/ff/2178/learning-through-malleable-software",
+      "source": "Luke Wroblewski",
+      "lane": "voices",
+      "summary": "A short post from the veteran product designer on learners reshaping study material with AI: he turns a guitar lesson into a play-along video shown as tablature, intervals or standard notation, whichever clicks, and his daughter, given a chemistry quiz app made from photos of her syllabus (using Intent, an AI app he features in many recent posts), added a periodic table and generated harder questions herself.",
+      "why": "The guitar example is the 'multiple representations' idea from maths teaching (the same fraction as a picture, a number line or symbols), and his daughter rewriting her own quiz suggests children will soon expect to reshape practice, not just receive it, which is a real question for how fixed MathGym's question formats should stay; it's short, and it leans on his own experiments rather than data."
+    },
+    {
+      "id": "2026-12-23-6",
+      "title": "Comédie-Française 2026–2027",
+      "url": "https://fontsinuse.com/uses/81916/comedie-francaise-2026-2027",
+      "source": "Fonts In Use (Bernard Lagacé & Lysandre Le Cléac’h)",
+      "lane": "inspiration",
+      "summary": "A Fonts In Use staff pick on the new season identity for the Comédie-Française, the Paris theatre company founded in 1680, built on blurred stage photos, giant '2026' and '2027' numerals and a round '1680' stamp, carried from metro posters and a tote bag to a schools cinema programme and the website, using just two typefaces (Kalice and Acid Grotesk).",
+      "why": "It's a working reference for a brand where numbers are the hero, which is Cuemath's natural territory: oversized figures doing the job of a logo across posters, print and web, held together by one display serif and one grotesk, an editorial type pairing simple enough to borrow for CueDesign's marketing layer."
+    }
+  ]
+}
