@@ -46,7 +46,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | httpster | httpster.net | 3 | Web design showcase |
 | Awwwards | awwwards.com | 2.5 | High volume, uneven; only jury favourites |
 | The Brand Identity | the-brandidentity.com | 3 | Free, detailed identity and digital-brand write-ups with studio quotes; a free alternative to Brand New. Featured 2026-11-29, 2026-12-03, 2026-12-05, 2026-12-09, 2026-12-13 and 2026-12-21 (AREA 17's Spellbook). new 2026-12-02. |
-| Pentagram (work) | pentagram.com/work | 3 | The studio's own case studies; primary source for its identity work. Featured 2026-11-29, 2026-12-03, 2026-12-15 and 2026-12-21 (H.E.R.E. Journal). new 2026-12-02. |
+| Pentagram (work) | pentagram.com/work | 3 | The studio's own case studies; primary source for its identity work. Featured 2026-11-29, 2026-12-03, 2026-12-15, 2026-12-21 (H.E.R.E. Journal) and 2026-12-25 (Macy's 100th parade, Emily Oberman). new 2026-12-02. |
 
 ## Industry news & trends
 | Source | URL | Score | Notes |
@@ -94,9 +94,9 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Source | URL | Score | Notes |
 |---|---|---|---|
 | Yu-kai Chou | yukaichou.com | 3 | Creator of the Octalysis gamification framework; writes on motivation design, AI × engagement. new 2026-09-16. |
-| Khan Academy Blog | blog.khanacademy.org | 3 | Primary source from the closest K-12 math-practice peer: motivation design (Missions, Gems, class goals), Khanmigo AI-tutor behaviour. Skip the curriculum/course announcements. 2026-12-17: featured Caroline Hu Flexer (Khan Academy Kids co-founder) on Sesame Street lessons for kids' apps. new 2026-11-09. |
+| Khan Academy Blog | blog.khanacademy.org | 3 | Primary source from the closest K-12 math-practice peer: motivation design (Missions, Gems, class goals), Khanmigo AI-tutor behaviour. Skip the curriculum/course announcements. 2026-12-17: featured Caroline Hu Flexer (Khan Academy Kids co-founder) on Sesame Street lessons for kids' apps. 2026-12-25: featured Kristen DiCerbo (chief learning officer) on keeping the AI 'Explain Your Thinking' assessment fair. new 2026-11-09. |
 | EdWorkingPapers (Annenberg, Brown) | edworkingpapers.com | 3 | Working papers in education research; randomised trials and meta-analyses on math practice apps and AI tutoring. Unreviewed, so state that in the why. Featured 2026-11-23 and 2026-11-26. new 2026-11-25. |
-| Bill McCallum — Mathematical Musings | mathematicalmusings.substack.com | 3 | Lead writer of the Common Core maths standards, co-founder of Illustrative Mathematics; short pieces on what maths education is for. Featured 2026-12-01 and 2026-12-13. new 2026-11-30. |
+| Bill McCallum — Mathematical Musings | mathematicalmusings.substack.com | 3 | Lead writer of the Common Core maths standards, co-founder of Illustrative Mathematics; short pieces on what maths education is for. Featured 2026-12-01, 2026-12-13 and 2026-12-25 ('Guess and check', three word-problem methods). Says he'll shift to teacher practice in 2027. new 2026-11-30. |
 | Dan Meyer — Mathworlds | danmeyer.substack.com | 3 | Maths-education writer who develops curriculum at Amplify (a competitor; he discloses it); hands-on tests of AI and maths practice software. Featured 2026-11-14, 2026-12-03 and 2026-12-11. new 2026-12-02. |
 | Dylan Kane — Five Twelve Thirteen | fivetwelvethirteen.substack.com | 3 | Working maths teacher; practical pieces on curriculum design, sequencing and what evidence says works. Featured 2026-12-05 and 2026-12-11. new 2026-12-04. |
 | Deconstructor of Fun | deconstructoroffun.com | 3 | Games-industry analysis and podcast (Michail Katkoff); operator write-ups on retention, live ops and motivation design from people who built the games. Featured 2026-12-05 and 2026-12-09. new 2026-12-04. |
@@ -117,6 +117,8 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | UX + AI (Ileana Marcut) | ileanamarcut.substack.com | 3 | Free Substack of hands-on design × AI guides, often co-written with a guest practitioner (e.g. John Ma of Factory on turning repeat review fixes into an agent design skill, with an example repo). Featured 2026-12-15. new 2026-12-14. |
 | George Vanjek | vanjek.co/bits | 3 | Independent product designer; short, well-crafted pages on his real day-to-day AI design process (sketch, Paper + Claude, canvas tweaks, coded prototype). Featured 2026-12-15. new 2026-12-14. |
 | Aaron Sagray | sagray.com | 3 | Leads design at Mural; long first-hand pieces on running a design org through an AI rebuild (review gates, levelling, hiring bar, design system behind an MCP server). Free. Featured 2026-12-21. new 2026-12-20. |
+| Kaelig Deloumeau-Prigent | kaelig.fr | 3 | Design engineering leader (now Mercury; previously Intuit, Shopify, Netlify, Salesforce); founded and co-chairs the W3C Design Tokens Community Group. Long, first-hand pieces on AI agents building design-system components, plus a 2026 'State of AI in Design Systems' study. Featured 2026-12-25 (April's 8-agent pipeline essay). new 2026-12-24. |
+| John Rubino — Design Thinker | johnrubino.substack.com | 3 | Product designer at a large bank; honest first-hand reports on how AI tools change a design team's process, with sources cited. Free. Featured 2026-12-25. new 2026-12-24. |
 
 ## Retired / do not cite
 | Source | Why |

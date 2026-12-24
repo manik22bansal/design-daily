@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-25",
+  "items": [
+    {
+      "id": "2026-12-25-1",
+      "title": "Innovating Without Cutting Corners: When New Kinds of Assessment Still Have to Meet the Standard",
+      "url": "https://blog.khanacademy.org/innovating-without-cutting-corners-when-new-kinds-of-assessment-still-have-to-meet-the-standard/",
+      "source": "Khan Academy Blog (Kristen DiCerbo)",
+      "lane": "essay",
+      "summary": "Khan Academy's chief learning officer explains how her team built 'Explain Your Thinking', a short test in which an AI chats with a student about how they solved a maths problem, without letting the friendly chat slip into hints that would make the score unfair.",
+      "why": "It's a build recipe for any AI check-in Cuemath adds to MathGym or tutor sessions: split the job across three AIs (one scores the answer against a short checklist, one writes the follow-up question, one strips out anything that gives the answer away), stop every chat after four turns so each kid gets the same chance, and keep rewriting the scoring checklist until it agrees with expert markers (theirs went from 0.55 to 0.97 in ten rounds, in under a week); the payoff is that 20% to 36% of students only showed they understood by the end of the chat, which a one-shot right/wrong score misses (follows the 20 Nov pick on the same feature; this one is about making it trustworthy)."
+    },
+    {
+      "id": "2026-12-25-2",
+      "title": "Age assurance frameworks and updates",
+      "url": "https://developer.apple.com/support/age-assurance/",
+      "source": "Apple Developer",
+      "lane": "news",
+      "summary": "Apple's developer page, updated on 23 December, says that from 1 January 2027 every new Apple account for an under-18 in California needs a parent or guardian to confirm the child's age, and apps can then ask Apple which age band the user falls in without ever seeing their birthday.",
+      "why": "It changes how a kids' app signs children up and ships features in the US: sign-up can read a parent-confirmed age band instead of asking a child for a birth date, and in Texas (with Alabama, Utah and Louisiana listed as coming soon) a 'significant change' to an app can make parents re-approve before a child keeps using it, so Cuemath's iOS launches for child accounts may need a parent-consent step designed in rather than bolted on."
+    },
+    {
+      "id": "2026-12-25-3",
+      "title": "Guess and check",
+      "url": "https://mathematicalmusings.substack.com/p/guess-and-check",
+      "source": "Mathematical Musings (Bill McCallum)",
+      "lane": "essay",
+      "summary": "The lead writer of the US Common Core maths standards gathers three classroom methods for helping students turn word problems into equations, including one where students guess an answer, check it, notice they repeat the same steps each time, and turn those steps into the equation.",
+      "why": "Each method is a ready-made interaction idea for MathGym word problems: the 'guess-checker' (guess 12, then 40, then 30 apples, spot the repeated calculation, swap the guess for x), writing a word equation before symbols ('lung capacity = smoking + other stuff'), and a study in which college algebra students who explained word problems with the numbers removed did better on ordinary word problems afterwards, which points to a 'no numbers yet' first step for kids who rush to calculate."
+    },
+    {
+      "id": "2026-12-25-4",
+      "title": "Building design system components with agent teams",
+      "url": "https://www.kaelig.fr/design-system-components-with-ai-agent-teams/",
+      "source": "Kaelig Deloumeau-Prigent",
+      "lane": "essay",
+      "summary": "A design-systems engineer who founded the W3C group standardising design tokens (the named colour, spacing and type values a design system shares) explains, in a 50-minute write-up from April, how he set up eight AI agents, each with one job, to turn a Figma design of a tricky menu into finished, tested code for Intuit's design system, the one behind QuickBooks.",
+      "why": "The lesson for CueDesign is where the automation stops: running fully on its own hit a quality ceiling, the step that mattered most was an agent writing a spec from the Figma file before any code existed, and the most valuable part turned out to be the six points where the pipeline pauses and asks a person to look, a concrete model for deciding which design-system calls your team keeps once AI starts building components (older piece, never featured)."
+    },
+    {
+      "id": "2026-12-25-5",
+      "title": "AI made us faster. Working together got harder.",
+      "url": "https://johnrubino.substack.com/p/ai-made-us-faster-working-together",
+      "source": "Design Thinker (John Rubino)",
+      "lane": "essay",
+      "summary": "A product designer at a large bank reports what happened when four designers spent a month building a working concept prototype with AI coding tools: building got faster, but coming up with ideas in a chat box and keeping four people's work in sync got slower.",
+      "why": "It's a team-level reality check for a design lead rolling out AI: prompting early ideas took longer than designing them, so he moved back to the canvas; splitting into two UI and two build roles kept the work manageable; skipping a design system up front hurt; and he cites the AI in Design 2026 survey, where 20% of designers said AI had reduced collaboration (up from 5% in 2025), alongside Anthropic's design team answering the same problem with small crits up to four times a week."
+    },
+    {
+      "id": "2026-12-25-6",
+      "title": "Macy’s 100th Thanksgiving Day Parade",
+      "url": "https://www.pentagram.com/work/macys-100th-thanksgiving-day-parade",
+      "source": "Pentagram (Emily Oberman)",
+      "lane": "inspiration",
+      "summary": "Pentagram's case study for the identity of New York's 100th Macy's Thanksgiving Day Parade: an anniversary logo built around Macy's red star, bold lettering borrowed from decades of old Macy's newspaper ads, and illustrations of marching bands and giant balloons by Adam Nickel, all rolled out across the store, TV and social media.",
+      "why": "A model for a milestone campaign that sits on top of a master brand without replacing it, with a kit of mark, star pattern, type and illustration that stretches from shop windows to TV title cards, and warmth that comes from the brand's own archive rather than generic 'fun' styling, which is the problem Cuemath faces in kid-facing moments like belt promotions and seasonal campaigns."
+    }
+  ]
+}
