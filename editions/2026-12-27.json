@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-27",
+  "items": [
+    {
+      "id": "2026-12-27-1",
+      "title": "Alpha School promises to supercharge kids’ education. It’s sending some into a ‘doom loop.’",
+      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "source": "The Verge (Benjamin Riley)",
+      "lane": "essay",
+      "paid": true,
+      "summary": "An investigation into Alpha School, the $40,000–$75,000-a-year 'AI-driven' private school, by Benjamin Riley (founder of the teacher-training nonprofit Deans for Impact and an open critic of the school), built on 20-plus insiders, internal memos and screenshots, showing that its Timeback software is mostly short videos and multiple-choice quizzes, that kids who fail a mastery test are sent back through the same lessons until they pass (the 'doom loop' staff say traps hundreds of students at a time), and that it is building 'Incept', where one AI writes lessons and a second AI approves them with no person reading them first.",
+      "why": "It's the clearest real-world case of an XP economy backfiring on kids, straight from internal memos: students must earn 125–180 XP a day and cash it in at roughly 100 XP = $1, so they threw end-of-course tests to farm XP, and when Alpha switched to awarding XP only for scores of 90% or more, an 89% earned nothing and kids started avoiding tests, which is exactly the trap Cuemath's belts and XP have to be designed around (the Incept section is also a warning about letting an AI judge sign off kids' content: one Grade 3 writing task asked about a pop song with a swear word in its title); The Verge marks the piece as subscriber content, so you may hit its metered paywall."
+    },
+    {
+      "id": "2026-12-27-2",
+      "title": "UI design workflow: context and knowledge architecture",
+      "url": "https://koultouridis.com/ui-design-workflow",
+      "source": "George Koultouridis (TomTom)",
+      "lane": "essay",
+      "summary": "A senior UI designer at TomTom (car navigation software) documents a process he built and now uses on real features: the designer draws only the key screens, an AI agent works out every other screen state from written rules, checks contrast and tap-target sizes, and hands everything over for review the way code is reviewed, under a rule that the agent must ask rather than guess whenever a decision isn't written down anywhere.",
+      "why": "It's the most concrete design-systems-meets-AI case study in months, with numbers: 6 key states and 3 key screens drawn by hand, 40 more states worked out by the agent, 14 open questions batched to the interaction designers and answered in a day, and contrast failures caught in 7 design-system components before any code was written; for CueDesign, his 'no-guessing rule', the 'run and compare' loop (every mismatch becomes a written rule in a product knowledge base) and 'write every file for two readers, the agent and a person without it' are habits you could adopt this week (he's upfront that it has run on two features with one designer and that he didn't measure speed; a shorter essay version, 'Reaching is not knowing', came out on 25 Dec)."
+    },
+    {
+      "id": "2026-12-27-3",
+      "title": "Your AI chat remembers everything. You don’t.",
+      "url": "https://johnrubino.substack.com/p/your-ai-chat-remembers-everything",
+      "source": "Design Thinker (John Rubino)",
+      "lane": "essay",
+      "summary": "A product designer sketches fixes for a problem anyone juggling AI chats knows, coming back to a conversation or agent session with no idea where you left off, grounding his ideas in research on how people resume interrupted work and showing them as wireframes he made with Claude.",
+      "why": "The research he gathers applies directly to a kid reopening MathGym after a few days away (people resume faster when their earlier work is still visible, programmers given automatic reminders finished interrupted tasks at twice the rate of those with only their own notes, and briefly planning your return makes the next task easier), and his design answers (a one-line 'where you left off' under each item, a welcome-back card that leads with decisions the system made on its own so you can keep or undo them, grouping by task rather than by date) translate straight into a return screen for students or tutors; his wireframes are untested, which he says himself, and he was also in the last edition."
+    },
+    {
+      "id": "2026-12-27-4",
+      "title": "Vienna Design Week 20th Edition",
+      "url": "https://fontsinuse.com/uses/81835/vienna-design-week-20th-edition",
+      "source": "Fonts In Use (Sirene Studio)",
+      "lane": "inspiration",
+      "summary": "Sirene Studio's poster series for the 20th Vienna Design Week, themed 'Pattern Recognition': the festival's initials V, D and W, set huge in the heavy typeface Futura Extra Bold, act as stencils filled with twenty different seamlessly repeating patterns drawn from everyday observations, with the rest of the logo in Neue Haas Grotesk rotated around them (the studio posted the entry itself).",
+      "why": "It's a ready model for a Cuemath pattern library: one fixed set of bold letterforms holds twenty interchangeable repeating patterns, so the look can change for every campaign, grade or belt level and still read as one brand, and 'pattern recognition' is a theme maths owns more honestly than any design festival."
+    }
+  ]
+}

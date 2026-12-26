@@ -38,7 +38,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Godly | godly.website | 4 | Top-tier web design |
 | siteInspire | siteinspire.com | 4 | Curated web design |
 | Minimal Gallery | minimal.gallery | 4 | Restraint done well |
-| Fonts In Use | fontsinuse.com | 4 | Typography in the wild. Foundries sometimes post entries for their own custom work (e.g. Typotheque's SFU signage, featured 2026-12-19); say so in the summary. Featured 2026-12-23 (Comédie-Française staff pick). |
+| Fonts In Use | fontsinuse.com | 4 | Typography in the wild. Foundries sometimes post entries for their own custom work (e.g. Typotheque's SFU signage, featured 2026-12-19); say so in the summary. Featured 2026-12-23 (Comédie-Française staff pick) and 2026-12-27 (Sirene Studio's Vienna Design Week posters, studio-posted). The fetch tool gets 403; curl with a browser user agent works. |
 | Typewolf | typewolf.com | 4 | Type trends + site of the day |
 | Brand New | underconsideration.com/brandnew | 3.5 | Identity reviews (also news). ⚠ Full reviews are member-paywalled — only the logo images are free. Cite only when the free portion genuinely stands alone (rare). |
 | Cosmos | cosmos.so | 3 | Visual research boards |
@@ -56,7 +56,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | It's Nice That | itsnicethat.com | 3 | Broad creative industry |
 | Creative Boom | creativeboom.com | 3 | UK creative industry news; independent editorial coverage of major design/brand decisions. Featured 2026-12-11 and 2026-12-19 (Basel city brand). new 2026-08-22. |
 | Fast Company Design | fastcompany.com/co-design | 3 | Mainstream design business coverage |
-| The Verge | theverge.com | 3 | Product/design-adjacent tech news. Featured 2026-12-07 and 2026-12-23 (David Pierce on Arc's shutdown). |
+| The Verge | theverge.com | 3 | Product/design-adjacent tech news. Featured 2026-12-07, 2026-12-23 (David Pierce on Arc's shutdown) and 2026-12-27 (Benjamin Riley's Alpha School investigation). ⚠ The fetch tool refuses theverge.com; verify with curl. Feature pages carry `isAccessibleForFree: false` (metered), so tag `paid` and log to the watchlist. |
 | Dezeen | dezeen.com | 3 | Architecture/industrial; taste-broadening |
 | Core77 | core77.com | 3 | Industrial design |
 | Framer Blog | framer.com/blog | 3 | Web design tooling |
@@ -118,7 +118,8 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | George Vanjek | vanjek.co/bits | 3 | Independent product designer; short, well-crafted pages on his real day-to-day AI design process (sketch, Paper + Claude, canvas tweaks, coded prototype). Featured 2026-12-15. new 2026-12-14. |
 | Aaron Sagray | sagray.com | 3 | Leads design at Mural; long first-hand pieces on running a design org through an AI rebuild (review gates, levelling, hiring bar, design system behind an MCP server). Free. Featured 2026-12-21. new 2026-12-20. |
 | Kaelig Deloumeau-Prigent | kaelig.fr | 3 | Design engineering leader (now Mercury; previously Intuit, Shopify, Netlify, Salesforce); founded and co-chairs the W3C Design Tokens Community Group. Long, first-hand pieces on AI agents building design-system components, plus a 2026 'State of AI in Design Systems' study. Featured 2026-12-25 (April's 8-agent pipeline essay). new 2026-12-24. |
-| John Rubino — Design Thinker | johnrubino.substack.com | 3 | Product designer at a large bank; honest first-hand reports on how AI tools change a design team's process, with sources cited. Free. Featured 2026-12-25. new 2026-12-24. |
+| John Rubino — Design Thinker | johnrubino.substack.com | 3 | Product designer at a large bank; honest first-hand reports on how AI tools change a design team's process, with sources cited. Free. Featured 2026-12-25 and 2026-12-27 ('Your AI chat remembers everything. You don't.', resumption research plus wireframes). new 2026-12-24. |
+| George Koultouridis | koultouridis.com | 3 | Senior UI designer at TomTom (car navigation, 12+ years); long, numbers-heavy case studies on an agent-native UI design process (key states drawn, the rest derived, a 'no-guessing rule', knowledge base). Also publishes shorter essays on Medium / Design Systems Collective (Cloudflare blocks fetches there; link his own site). Featured 2026-12-27. new 2026-12-26. |
 
 ## Retired / do not cite
 | Source | Why |
