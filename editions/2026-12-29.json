@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "id": "2026-12-29-1",
+      "title": "If you are doing New Years resolutions, make sure to include this one thing",
+      "url": "https://kristenberman.substack.com/p/if-you-are-doing-new-years-resolutions",
+      "source": "Kristen Berman (Irrational Labs)",
+      "lane": "essay",
+      "summary": "Behavioural scientist Kristen Berman, co-founder of the consultancy Irrational Labs, explains 'implementation intentions', the simple habit of deciding in advance exactly when, where and how you'll do something ('if it's Tuesday, I work out at 6am before the kids get up'), shows how Duolingo and Headspace build it into their apps, and lists the research behind it, including three recent meta-analyses (reviews that pool many earlier studies).",
+      "why": "It's a ready-made idea for MathGym's January restart: asking a child or parent to pick a practice slot ('after school, at the kitchen table') is one of the few nudges with solid evidence behind it, including a 2026 review of 42 studies and 12,957 children that found a small-to-moderate effect, and Irrational Labs' own Headspace test, where adding a daily-commitment step to onboarding raised app opens by 7.5%; the catch she flags matters for design, though: in the biggest review (642 tests) the effect was roughly zero for people who weren't already motivated, so a 'pick your time' prompt helps the kids who want to practise and won't rescue the ones who don't."
+    },
+    {
+      "id": "2026-12-29-2",
+      "title": "How Duolingo, Finch and 857 other apps design streaks (and why)",
+      "url": "https://mobbin.com/blog/streaks-are-about-losing-a-study-of-859-streak-designs",
+      "source": "Mobbin (Rebekah Bek)",
+      "lane": "essay",
+      "summary": "Mobbin, the library of real app screenshots, looked at 859 streak screens across learning, wellness and habit apps and found that nearly all of them count days in a row that you opened the app rather than anything you learned, then walks through the four levers they pull (hope, the urge to finish a pattern, a character who needs you, and fear of losing) and the escape hatches apps have since added, from Duolingo's streak freezes to Finch's 'repair' hammer.",
+      "why": "It's a design brief for missed days in Cuemath's streaks and belts, timely now that India's draft child-safety guidelines (21 Dec edition) would switch off reward streaks for child accounts: the habit study it cites (Phillippa Lally at UCL) found that missing one day 'did not materially affect' habit formation, yet most streaks are built to make a miss feel catastrophic, so the gentler patterns worth borrowing are Finch showing a missed day as something you can repair, Runna quietly moving a missed workout to later in the week and Alma's 14-day 'vacation mode', with Duolingo's own numbers to argue from (40% more people kept a 7-day streak when one lesson counted instead of the full daily goal, and allowing two freezes instead of one brought back 200,000 daily users); it complements the Peru trial in the 23 Dec edition, whose streaks counted weeks, not days, and it first ran in September (updated 1 December)."
+    },
+    {
+      "id": "2026-12-29-3",
+      "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+      "url": "https://www.youtube.com/watch?v=8-PWQD1OAfk",
+      "source": "How I AI (Claire Vo), with Loom's Rick Messer and Zach Waugh",
+      "lane": "voices",
+      "summary": "A free 27-minute video episode of Claire Vo's 'How I AI' show, out 28 December, in which Loom designer Rick Messer and engineer Zach Waugh explain how the two of them were given six weeks to replace Loom's old Mac app with a new one built from scratch using AI coding tools, and how designers and product managers on the team now ship code themselves.",
+      "why": "It's a real example of a designer working directly in production code from a team that actually shipped (Atlassian launched the rebuilt app in October, native and about 80% smaller), useful if Cuemath's designers start making changes in the codebase themselves: the chapters to watch are 'Debug panels as a design tool' (5:10) and 'How PMs and designers ship code' (7:29), and the episode also covers a Figma trick for pixel-precise prompts and what to do with a 50,000-line pull request (one giant bundle of code changes); I couldn't get a transcript, so this pick rests on the episode's chapter list and show notes, not a full watch."
+    },
+    {
+      "id": "2026-12-29-4",
+      "title": "Serviceplan Innovation and Bolt improve maps for wheelchair users",
+      "url": "https://the-brandidentity.com/project/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users",
+      "source": "The Brand Identity (Serviceplan Innovation × Bolt)",
+      "lane": "inspiration",
+      "summary": "Wheels4Wheels, built by ad group Serviceplan's research arm with the mobility company Bolt and 1ar labs, turns the vibrations Bolt's e-scooters pick up into ratings of how smooth or rough each street is and adds them to OpenStreetMap (the free shared map many navigation apps draw on) so wheelchair users can plan routes; the project is explained through a five-colour rating scale, a wordmark cut into coloured segments like streets on a map, and a demo map that shows how confident the team is in each rating.",
+      "why": "Two decisions carry straight over to how Cuemath shows progress to kids and parents: they deliberately avoided traffic-light red, amber and green because 'the presence of a rating mattered in its own right' (even 'Very Bad' gives you something to plan around), a good argument against red 'failure' cells on a skill map, and they show a confidence level next to every rating, an honest way to present any estimated mastery score; the identity built from the product's own data (letterforms split into segments in the rating colours) is also a neat model for a brand system that grows out of belt colours; it's from 17 December, a little older than usual."
+    }
+  ]
+}

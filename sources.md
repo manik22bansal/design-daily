@@ -34,7 +34,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 ## Visual inspiration
 | Source | URL | Score | Notes |
 |---|---|---|---|
-| Mobbin | mobbin.com | 4 | Real product UI patterns. Its blog runs long data studies built on its screen library (onboarding, streaks, dashboards); featured the 1,460-flow onboarding study 2026-12-13. |
+| Mobbin | mobbin.com | 4 | Real product UI patterns. Its blog runs long data studies built on its screen library (onboarding, streaks, dashboards); featured the 1,460-flow onboarding study 2026-12-13 and the 859-streak study 2026-12-29 (from September, updated 1 Dec; passed over 12-08 and 12-14 because it was old and streaks had just run). |
 | Godly | godly.website | 4 | Top-tier web design |
 | siteInspire | siteinspire.com | 4 | Curated web design |
 | Minimal Gallery | minimal.gallery | 4 | Restraint done well |
@@ -45,7 +45,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Savee | savee.com | 3 | Visual reference |
 | httpster | httpster.net | 3 | Web design showcase |
 | Awwwards | awwwards.com | 2.5 | High volume, uneven; only jury favourites |
-| The Brand Identity | the-brandidentity.com | 3 | Free, detailed identity and digital-brand write-ups with studio quotes; a free alternative to Brand New. Featured 2026-11-29, 2026-12-03, 2026-12-05, 2026-12-09, 2026-12-13 and 2026-12-21 (AREA 17's Spellbook). new 2026-12-02. |
+| The Brand Identity | the-brandidentity.com | 3 | Free, detailed identity and digital-brand write-ups with studio quotes; a free alternative to Brand New. Featured 2026-11-29, 2026-12-03, 2026-12-05, 2026-12-09, 2026-12-13, 2026-12-21 (AREA 17's Spellbook) and 2026-12-29 (Serviceplan × Bolt Wheels4Wheels, 17 Dec). Site is on holiday until early January 2027. new 2026-12-02. |
 | Pentagram (work) | pentagram.com/work | 3 | The studio's own case studies; primary source for its identity work. Featured 2026-11-29, 2026-12-03, 2026-12-15, 2026-12-21 (H.E.R.E. Journal) and 2026-12-25 (Macy's 100th parade, Emily Oberman). new 2026-12-02. |
 
 ## Industry news & trends
@@ -87,7 +87,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Shreyas Doshi | x.com/shreyas | 3 | Product strategy + craft, sharp threads |
 | Elena Verna — Elena's Growth Scoop | elenaverna.com | 3 | Growth leader; product × growth × AI takes, free newsletter. Feature the concrete product/design pieces, skip the personal-career and rant posts. new 2026-11-19. |
 | Sean Goodwin | seangood.win | 3 | Senior staff product designer at Harvey (ex-Atlassian, Loom, Twitter); short, sharp essays on process and AI-era prototyping; also writes the 'Shipping to Prod' Substack. Featured 2026-11-29. new 2026-11-28. |
-| Kristen Berman — Product Teardowns | kristenberman.substack.com | 3 | Co-founder of Irrational Labs (behavioural science consultancy); weekly short video teardowns plus written posts applying behavioural research to product decisions, pricing and choice design. Free. Featured 2026-12-15. new 2026-12-14. |
+| Kristen Berman — Product Teardowns | kristenberman.substack.com | 3 | Co-founder of Irrational Labs (behavioural science consultancy); weekly short video teardowns plus written posts applying behavioural research to product decisions, pricing and choice design. Free. Featured 2026-12-15 and 2026-12-29 (implementation intentions, with three meta-analyses and Irrational Labs' Headspace test). new 2026-12-14. |
 | Jeff Patton (J Patton & Associates) | jpattonassociates.com | 3 | Author of User Story Mapping; occasional articles on product thinking, now including how he built his method into a Claude plugin. Feature his own articles over Lenny's episode pages (written takeaways there are paid). Featured 2026-12-19. new 2026-12-18. |
 
 ## Gamification & motivation design
@@ -120,6 +120,7 @@ Sections group sources by domain. They do NOT map 1:1 to the four edition lanes 
 | Kaelig Deloumeau-Prigent | kaelig.fr | 3 | Design engineering leader (now Mercury; previously Intuit, Shopify, Netlify, Salesforce); founded and co-chairs the W3C Design Tokens Community Group. Long, first-hand pieces on AI agents building design-system components, plus a 2026 'State of AI in Design Systems' study. Featured 2026-12-25 (April's 8-agent pipeline essay). new 2026-12-24. |
 | John Rubino — Design Thinker | johnrubino.substack.com | 3 | Product designer at a large bank; honest first-hand reports on how AI tools change a design team's process, with sources cited. Free. Featured 2026-12-25 and 2026-12-27 ('Your AI chat remembers everything. You don't.', resumption research plus wireframes). new 2026-12-24. |
 | George Koultouridis | koultouridis.com | 3 | Senior UI designer at TomTom (car navigation, 12+ years); long, numbers-heavy case studies on an agent-native UI design process (key states drawn, the rest derived, a 'no-guessing rule', knowledge base). Also publishes shorter essays on Medium / Design Systems Collective (Cloudflare blocks fetches there; link his own site). Featured 2026-12-27. new 2026-12-26. |
+| How I AI (Claire Vo) | youtube.com/@howiaipodcast | 3 | Claire Vo's show in the Lenny's Newsletter network: free video episodes where practitioners demo their actual AI workflow (e.g. Loom's designer and engineer rebuilding the Mac app). Link the free YouTube episode; transcripts on lennysnewsletter.com are paid. Auto-captions were rate-limited on 2026-12-28, so check what you can verify before featuring. Featured 2026-12-29. new 2026-12-28. |
 
 ## Retired / do not cite
 | Source | Why |
