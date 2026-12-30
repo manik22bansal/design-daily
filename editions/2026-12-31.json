@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "id": "2026-12-31-1",
+      "title": "The Best Designers Know When to Say No",
+      "url": "https://www.sagray.com/articles/the-best-designers-know-when-to-say-no",
+      "source": "Aaron Sagray (Mural)",
+      "lane": "essay",
+      "summary": "Aaron Sagray, who leads design at the online whiteboard company Mural, draws on interviewing more than 100 designers this year (roughly one interview for every seven portfolios, with fewer than half reaching the full loop) to argue that AI tools now let almost anyone produce polished screens, so what separates the designers he hires is taste (knowing what good is) and judgment (knowing what to do about it), and both show up as the ability to say no; published 28 December.",
+      "why": "It reads as a ready-made crit and hiring rubric for a design lead: he names five habits he keeps seeing in reviews (bringing ten AI-generated options to crit and asking for help choosing, designing every feature from the kickoff list, cramming in every good idea, spending days prompting polish onto a weak prototype, and stopping at the first thing that works), gives drills to fix them ('bring me one, tell me which two it beat, and tell me why they lost'; list a prototype's assumptions before and after building it), and describes a setup CueDesign could copy if Cuemath's designers generate UI with AI: a rules file where every 'never do this again' correction lives so the AI reads it on every run, and an MCP server (a connector that lets AI tools read the design system directly) so agents build from existing components instead of drifting."
+    },
+    {
+      "id": "2026-12-31-2",
+      "title": "I Rebuilt a 2.5-Year Literacy Project in 10 Hours with Claude Fable 5.1",
+      "url": "https://carlaeng.substack.com/p/i-rebuilt-a-25-year-literacy-project",
+      "source": "AI meets ABCs (Carla Engelbrecht, Ed.D.)",
+      "lane": "essay",
+      "summary": "Carla Engelbrecht, who has spent 25 years making children's learning media for Sesame Workshop, PBS Kids and Netflix, rebuilds iREAD, a reading app for first graders that took her Sesame team of about 15 people two and a half years to make in 2007, as a playable prototype in one working day with Claude, and explains what made it work: an 1,100-word brief, a plan with review checkpoints, and game engines kept separate from the content they teach.",
+      "why": "It's a rare first-hand account of an AI build of a kids' practice product by someone who knows the pedagogy, and the lessons carry over to MathGym: four reusable game engines that teach a new skill just by swapping a content file; a review gate after each engine so the AI doesn't 'build 40 versions of a bad idea'; Claude confidently proposing a game that mixed up two reading skills, which only her expertise caught, because the AI's own checks tested whether things loaded rather than whether they taught; and the idea she finds most promising, cheap themed versions of the same lesson sequence (trucks, sharks, dinosaurs) for the child who hates the subject; she says she wouldn't ship it yet, and it's from September, older than usual but not featured before."
+    },
+    {
+      "id": "2026-12-31-3",
+      "title": "My 2026 Predictions Scored 75%: Right About Machines, Wrong About People",
+      "url": "https://www.uxtigers.com/post/2026-predictions-scored",
+      "source": "Jakob Nielsen (UX Tigers)",
+      "lane": "voices",
+      "summary": "Usability researcher Jakob Nielsen grades the 18 predictions he made for 2026 (75% accurate on average) and adds six big developments he missed, in a long year-end piece he labels a 55-minute read, published 30 December.",
+      "why": "Two parts earn the time: the pattern in his own misses (forecasts that only needed a technology trend to continue scored 94%, while those that needed people or organisations to change scored 57%) is a useful discount to apply to any Cuemath plan that depends on parents, teachers or internal teams changing habits; and his section on AI learning to design before it learned to evaluate puts numbers behind Sagray's argument (by his tally, top models met 99% of the criteria across 160 design briefs against 98% for human designers but scored 0.58 for distinctiveness against 0.90, and the best AI usability review agreed with expert reviewers at a kappa of 0.19, a measure where 1 is perfect agreement and 0 is chance); his 'dark patterns move to the model layer' section also points to a 37-pattern catalogue of manipulative chatbot behaviour (flattery, guilt trips when you try to leave) worth checking any AI tutor against; skim the AI-industry sections."
+    },
+    {
+      "id": "2026-12-31-4",
+      "title": "Creating Realistic Shadows When Elements Overlap",
+      "url": "https://blog.master.dev/creating-realistic-shadows-when-elements-overlap/",
+      "source": "Master.dev blog (Koen van Haalen)",
+      "lane": "inspiration",
+      "summary": "Front-end developer Koen van Haalen shows, with before-and-after toggles on two mock websites, why shadows look wrong when one raised element sits over another (a cart panel over a product grid, a submenu over its parent menu) and how to fix it by having each surface draw the shadows that fall on it, sized by how far apart the two layers are; published 30 December.",
+      "why": "It names a flaw in how most design systems handle depth, one fixed shadow per elevation level measured from the page, which only looks right when raised things never overlap; that's worth knowing for the elevation scale in a system like CueDesign, where dropdowns, popovers and draggable pieces often stack, and the author is honest that the fix adds extra markup and JavaScript and only shows with pronounced shadows, so it's a per-component call rather than a new rule."
+    }
+  ]
+}
