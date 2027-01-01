@@ -1,0 +1,41 @@
+{
+  "date": "2027-01-02",
+  "items": [
+    {
+      "id": "2027-01-02-1",
+      "title": "Can an AI Tutor Backed by Humans Raise Test Scores? What a Study of Live + AI Found",
+      "url": "https://accelerate.us/varsity-tutors-study-ai-tutoring/",
+      "source": "Accelerate (write-up of an independent Mathematica evaluation)",
+      "lane": "essay",
+      "summary": "Accelerate, a US nonprofit that pays for independent tests of school AI tools, reports on Mathematica's evaluation of Varsity Tutors' 'Live + AI' (a chat tutor with human tutors on call) among about 2,200 students in grades 3–8 in spring 2026: their maths and reading scores came out no different from similar students without it, most children barely used it, and the product has since been withdrawn from schools.",
+      "why": "The failure was usage and format, not the AI: 96% of children logged in but only 15% hit the three-sessions-a-week target, the typical student opened the tutor chat about once every ten weeks, and third graders used it least because a text-only tutor asks young children to read and type (teachers asked for voice), which is the design brief for any AI help inside MathGym; Accelerate's companion write-up of Skye, a spoken maths tutor from Third Space Learning (an online maths-tutoring company much like Cuemath), found the same flat scores and the same usage gap."
+    },
+    {
+      "id": "2027-01-02-2",
+      "title": "Design Principles for AI-Powered Experiences for Kids",
+      "url": "https://carlaeng.substack.com/p/ai-design-guidelines-kids",
+      "source": "AI meets ABCs (Carla Engelbrecht, Ed.D.)",
+      "lane": "essay",
+      "summary": "The written version of a May 2026 keynote at kidTECH Los Angeles, in which Carla Engelbrecht, who has made children's learning media for 25 years (Sesame Workshop, PBS Kids, Netflix), sets out the rules she follows when building with AI for kids, from taking responsibility for everything the AI produces to deciding in advance how a product reacts when a child tries to break it.",
+      "why": "It reads as a checklist for any AI feature Cuemath puts in front of children: have the AI ask questions instead of handing over answers (she points to Khanmigo), be wary of making it act like a friend, script the failure cases up front (a kid typing 'poop', raising self-harm or reporting a bug, and when that gets flagged to a parent or a human), and structure the AI's source material the way she does for her alphabet-song writer (approved words, phonics rules, past examples), which maps directly onto generating maths practice; she also notes California's SB 243 already makes companion chatbots remind known minors every three hours that they're talking to a machine; it's from May, older than usual, and not featured before."
+    },
+    {
+      "id": "2027-01-02-3",
+      "title": "Designing a more intuitive ŌURA app",
+      "url": "https://www.instrument.com/work/oura-app",
+      "source": "Instrument (case study)",
+      "lane": "inspiration",
+      "summary": "Portland studio Instrument's case study of its redesign of the Oura app, which turns readings from a sleep- and health-tracking ring into daily scores, showing how it untangled a screen crowded with numbers using one consistent colour code and three levels of chart detail.",
+      "why": "The three-level chart system (a ring or bar for today at a glance, a focused metric for the week, a detailed explorable view for months) is the structure a MathGym progress screen or parent report needs once belts, XP, streaks and skill mastery compete for the same space, and Instrument shares results after relaunch (Today tab tap-through up 7 points to 42%); the page isn't dated, but the redesign won 2026 Webby awards, so this is older work that resurfaced this week."
+    },
+    {
+      "id": "2027-01-02-4",
+      "title": "Animating a Navigational “Notch”",
+      "url": "https://blog.master.dev/animating-a-navigational-notch/",
+      "source": "Master.dev blog (Chris Coyier)",
+      "lane": "inspiration",
+      "summary": "Chris Coyier, who started CSS-Tricks and co-founded CodePen, builds a navigation bar with a rounded notch that slides along to hold the current-page marker, with live editable demos, using border-shape, a new CSS property that lets a web page draw custom outlines.",
+      "why": "It's a tidy pattern for a kids' app tab bar or a marker moving along a level path: the whole animated shape is driven by a single number (which tab is active), so the notch and the marker can't drift apart, the curves come from touching circles and Pythagoras, the motion overshoots slightly and settles, and it switches off for people who ask their device to reduce motion; border-shape only works in Chrome for now, with a plain rounded bar as the fallback."
+    }
+  ]
+}
